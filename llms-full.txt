@@ -3,6 +3,8 @@
 > Le guide indépendant de l’assainissement individuel en Loire-Atlantique et en Vendée
 
 ## Repères Assainissement
+
+- [Plan du site](https://reperes-assainissement.fr/plan-du-site): toutes les pages du site rangées par thème
 URL : https://reperes-assainissement.fr/
 
 Guide indépendant · Loire-Atlantique & Vendée
