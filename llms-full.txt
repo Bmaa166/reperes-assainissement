@@ -4052,3 +4052,100 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Vouillé-les-Marais : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Vouvant : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Xanton-Chassenon : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
+
+## Raccordement obligatoire au tout-à-l’égout : délai, prix et que faire de la fosse
+URL : https://reperes-assainissement.fr/raccordement-tout-a-l-egout
+
+Accueil
+›
+Raccordement au tout-à-l’égout
+Raccordement obligatoire au tout-à-l’égout : délai, prix et que faire de la fosse
+Le réseau public passe devant votre maison équipée d’une fosse : ce que dit la loi, ce que vous allez payer et l’ordre des démarches, avec l’exemple chiffré de Nantes Métropole.
+Par Repères Assainissement
+Mis à jour le 08/12/2026
+Lecture : 5 min
+En bref
+Délai
+: 2 ans après la mise en service du réseau dans votre rue, parfois prolongé par le maire.
+Si vous tardez
+: une somme au moins égale à la redevance d’assainissement, majorable jusqu’à 100 %.
+Prix
+: environ 100 à 440 € par mètre de tranchée sur votre terrain, plus la PFAC de votre intercommunalité.
+Ancienne fosse
+: à vider par un vidangeur agréé, puis à neutraliser, à vos frais.
+Sommaire
+Le délai de 2 ans
+Si on tarde
+Le prix des travaux
+La PFAC
+Les aides
+L’ancienne fosse
+Les étapes
+Questions fréquentes
+Quand le réseau public d’eaux usées arrive dans votre rue, vous avez 2 ans pour y raccorder votre maison. Passé ce délai, vous payez une somme au moins égale à la redevance d’assainissement, qui peut être doublée. Les travaux sur votre terrain sont à votre charge, comme la PFAC, et l’ancienne fosse doit être vidée puis neutralisée.
+Combien de temps a-t-on pour se raccorder au tout-à-l’égout ?
+Deux ans, à compter de la mise en service du réseau public de collecte qui passe devant votre maison (article L1331-1 du Code de la santé publique). Le délai court même si vous avez une fosse en bon état : le raccordement est obligatoire dès que la maison a accès au réseau, directement ou par une voie privée.
+Une exception : le maire peut, par un arrêté approuvé par le préfet, prolonger ce délai pour une maison dont le permis de construire a moins de 10 ans et dont l’installation individuelle est réglementaire et en bon état. La prolongation ne peut pas dépasser 10 ans. Elle n’est pas automatique : renseignez-vous auprès de la mairie. Votre dernier rapport du
+contrôle du SPANC
+montre l’état de l’installation.
+Que risque-t-on si on ne se raccorde pas à temps ?
+Deux choses. D’abord, dès la mise en service du réseau, la collectivité peut déjà vous faire payer une somme égale à la redevance d’assainissement, comme si vous étiez raccordé. Ensuite, si les 2 ans passent sans raccordement, cette somme reste due tant que vous n’êtes pas raccordé, et la collectivité peut la majorer jusqu’à 100 % (article L1331-8). Après une mise en demeure, la collectivité peut aussi faire exécuter les travaux d’office, à vos frais.
+Ce que vous payez selon le moment, d’après le Code de la santé publique
+Période
+Ce qui peut vous être demandé
+Entre la mise en service du réseau et votre raccordement
+Une somme égale à la redevance d’assainissement, si la collectivité l’a décidé
+Après les 2 ans, sans raccordement
+Une somme au moins égale à la redevance, majorable jusqu’à 100 %
+Après mise en demeure restée sans effet
+Les travaux faits d’office, facturés au propriétaire
+Au raccordement
+La PFAC, payée une seule fois (article L1331-7)
+Combien coûtent les travaux de raccordement ?
+Sur votre terrain, comptez environ 100 à 440 € par mètre linéaire de tranchée : 100 à 400 € selon Habitatpresto, 220 à 440 € selon Prix-travaux-m2. Le total dépend surtout de la distance entre la maison et la boîte de branchement en limite de propriété. Voici ce que donnent ces fourchettes :
+Coût de la partie privée selon la longueur de tranchée. Calcul : 100 à 440 € par mètre × longueur. Hors PFAC, hors pompe de relevage, hors reprise des évacuations intérieures.
+Longueur sur votre terrain
+Fourchette
+5 m
+500 à 2 200 €
+10 m
+1 000 à 4 400 €
+20 m
+2 000 à 8 800 €
+30 m
+3 000 à 13 200 €
+La partie du branchement sous la voie publique est faite par la commune (ou son service d’assainissement), qui peut vous en faire rembourser tout ou partie (article L1331-2). Si la maison est plus basse que le réseau, une pompe de relevage peut être nécessaire : faites-la chiffrer à part. Demandez au service d’assainissement la cote du branchement avant de faire chiffrer les travaux.
+Qu’est-ce que la PFAC et combien coûte-t-elle ?
+La participation pour le financement de l’assainissement collectif (PFAC) est une somme payée une seule fois, au moment du raccordement. Chaque intercommunalité en fixe le montant et le mode de calcul, sans pouvoir dépasser 80 % du coût d’une installation individuelle réglementaire (article L1331-7). Sur Nantes Métropole, elle est due aussi par les maisons qui existaient avant le réseau ; son tarif est de 26,25 € par m² au 1er janvier 2026.
+Ailleurs en Loire-Atlantique et en Vendée, le montant varie : demandez-le au service d’assainissement collectif de votre intercommunalité avant de signer un devis, et demandez aussi si un délai de paiement existe.
+Existe-t-il des aides pour se raccorder ?
+Certaines collectivités aident à financer les travaux. Nantes Métropole aide les propriétaires dont le raccordement a été contrôlé non conforme et qui doivent faire des travaux, jusqu’à 65 % du montant, dans la limite de 3 200 € TTC de travaux éligibles. Renseignez-vous auprès de votre intercommunalité et consultez notre page sur les
+aides à l’assainissement
+.
+Que faire de l’ancienne fosse septique ?
+Elle doit être mise hors d’état de servir dès que le branchement est fait, à vos frais (article L1331-5). En pratique : vidange complète par un vidangeur agréé, désinfection, puis comblement avec du sable. Le vidangeur vous remet un bordereau de suivi : gardez-le, il prouve que la fosse a été vidée dans les règles.
+Trouvez un professionnel agréé dans notre liste des
+vidangeurs agréés de Loire-Atlantique
+ou des
+vidangeurs agréés de Vendée
+.
+Dans quel ordre faire les démarches ?
+Dès le courrier de la mairie
+: notez la date de mise en service du réseau, elle fait partir les 2 ans.
+Sans attendre
+: demandez au service d’assainissement la position et la profondeur de votre boîte de branchement, le montant de la PFAC et le règlement du service.
+Ensuite
+: faites chiffrer au moins deux devis pour la tranchée et la canalisation, avec la longueur exacte et la pompe si besoin.
+Après les travaux
+: faites contrôler le raccordement par le service d’assainissement (son règlement dit à quel moment) ; ce contrôle est valable 10 ans.
+Dans la foulée
+: faites vider et neutraliser l’ancienne fosse, et gardez le bordereau du vidangeur.
+Questions fréquentes
+Combien de temps a-t-on pour se raccorder au tout-à-l’égout ?
+Deux ans à partir de la mise en service du réseau public dans votre rue (Code de la santé publique, article L1331-1). Le maire peut prolonger ce délai, jusqu’à 10 ans au plus, si la maison a un permis de construire de moins de 10 ans et une installation individuelle réglementaire en bon état.
+Que se passe-t-il si on ne se raccorde pas dans les 2 ans ?
+Vous payez chaque année une somme au moins égale à la redevance d’assainissement, que la collectivité peut majorer jusqu’à 100 % (article L1331-8). Après mise en demeure, elle peut aussi faire réaliser les travaux d’office, à vos frais.
+Combien coûte un raccordement au tout-à-l’égout ?
+La partie sur votre terrain se chiffre en général entre 100 et 440 € par mètre de tranchée selon les guides de prix. S’ajoutent la PFAC fixée par votre intercommunalité et, parfois, une part du branchement sous la voie publique.
+Faut-il garder ou enlever l’ancienne fosse septique ?
+Elle doit être mise hors d’état de servir, à vos frais (article L1331-5) : vidange par un vidangeur agréé, puis désinfection et comblement. Gardez le bordereau de suivi remis par le vidangeur agréé.
