@@ -4,3 +4,7 @@
 /etapes-travaux.html /prix 301
 /verifier-devis /prix 301
 /verifier-devis.html /prix 301
+
+# Fichiers internes du dépôt : jamais servis au public (audit sécurité 09/12/2026)
+/.github/* / 302
+/README.md / 302
