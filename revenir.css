@@ -1,0 +1,22 @@
+/* Revenir : reprise de lecture, partage, Pinterest */
+.rv-b{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid var(--line,#dde3e8);border-radius:999px;background:var(--card,#fff);color:var(--ink,#13232b);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;text-decoration:none;line-height:1.2}
+.rv-b:hover{background:var(--brand-soft,#eef3f5);color:var(--ink,#13232b)}
+.ux-page .rv-b{margin-left:0}
+.rv-pin::before{content:"";width:14px;height:14px;border-radius:50%;background:#e60023;flex:none}
+.rv-end{margin:2.2rem 0 1.4rem;padding:1rem 1.1rem;border:1px solid var(--line,#dde3e8);border-radius:14px;background:var(--bg-2,#f6f8f9)}
+.rv-end-q{margin:0 0 .6rem;font-weight:600}
+.rv-top{display:flex;flex-wrap:wrap;gap:8px;margin:.4rem 0 .9rem}
+.rv-top .rv-b{padding:6px 12px;font-size:.85rem}
+.rv-row{display:flex;flex-wrap:wrap;gap:8px}
+.rv-resume{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:4px;max-width:min(420px,calc(100vw - 96px));padding:6px 6px 6px 14px;border:1px solid var(--line,#dde3e8);border-radius:14px;background:var(--card,#fff);color:var(--ink,#13232b);box-shadow:0 6px 24px rgba(0,0,0,.12);opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s;pointer-events:none}
+.rv-resume.on{opacity:1;transform:none;pointer-events:auto}
+.rv-resume-a{display:flex;flex-direction:column;min-width:0;color:inherit;text-decoration:none;font-size:.88rem;line-height:1.3}
+.rv-resume-a strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--brand,#0e7c86)}
+.rv-resume-k{opacity:.75;font-size:.8rem}
+.rv-x{flex:none;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:inherit;font-size:1.3rem;line-height:1;cursor:pointer}
+.rv-x:hover{background:var(--brand-soft,#eef3f5)}
+body.ux-has-mbar .rv-resume,body.ux-has-wa .rv-resume{bottom:84px}
+[data-theme=dark] .rv-end{background:var(--card,#1b2328)}
+.rv-top+*{margin-top:0}
+@media print{.rv-top,.rv-end,.rv-resume,.rv-b{display:none!important}}
+@media (prefers-reduced-motion:reduce){.rv-resume{transition:none}}

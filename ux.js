@@ -6,6 +6,8 @@
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   if (get('ux-theme') === 'dark') root.setAttribute('data-theme', 'dark');
   var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/ux.css?' + V; document.head.appendChild(css);
+  /* Revenir : reprise de lecture, partage (module à part, rien n'est envoyé) */
+  var rv = document.createElement('script'); rv.src = '/revenir.js?' + V; rv.defer = true; rv.dataset.pin = '1'; document.head.appendChild(rv);
 
   /* UTM : gardés le temps de la visite, ajoutés aux formulaires */
   var UK = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'], utm = {};
