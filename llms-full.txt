@@ -4149,3 +4149,309 @@ Combien coûte un raccordement au tout-à-l’égout ?
 La partie sur votre terrain se chiffre en général entre 100 et 440 € par mètre de tranchée selon les guides de prix. S’ajoutent la PFAC fixée par votre intercommunalité et, parfois, une part du branchement sous la voie publique.
 Faut-il garder ou enlever l’ancienne fosse septique ?
 Elle doit être mise hors d’état de servir, à vos frais (article L1331-5) : vidange par un vidangeur agréé, puis désinfection et comblement. Gardez le bordereau de suivi remis par le vidangeur agréé.
+
+## Phytoépuration : prix, entretien et accord du SPANC en Loire-Atlantique et en Vendée
+URL : https://reperes-assainissement.fr/phytoepuration
+
+Accueil›Filières›PhytoépurationPhytoépuration : prix, entretien et accord du SPANC en Loire-Atlantique et en Vendée
+L’assainissement par filtres plantés de roseaux, avec les chiffres des fabricants agréés et les tarifs des contrôles de 31 SPANC du 44 et du 85.
+Par Repères AssainissementMis à jour le 18/12/2026Lecture : 10 min
+La phytoépuration épure les eaux usées par des filtres de graviers plantés de roseaux, sans électricité si le terrain a assez de pente. Pour 5 pièces principales, deux fabricants agréés annoncent 8 585 à 9 614 € HT, soit environ 9 400 à 10 600 € TTC en rénovation. Prévoyez 10 à 15,5 m² de filtres et l’accord du SPANC avant travaux.
+En bref
+Prix : 8 585 à 9 614 € HT pour un modèle 5 EH, selon le fabricant, avant étude de sol et contrôles du SPANC.
+Contrôles du SPANC (conception + réalisation) : de 126 à 380 € selon l’intercommunalité, environ 200 € en valeur médiane sur 31 SPANC.
+Entretien : désherbage, coupe des roseaux une fois par an, raclage des dépôts environ tous les 10 ans.
+Autoconstruction : permise ou interdite selon l’agrément du modèle choisi.
+Sommaire
+Le prix
+La surface
+Les démarches avec le SPANC
+L’entretien
+L’autoconstruction
+Les inconvénients
+Face aux autres filières
+Questions fréquentes
+L’eau traverse les graviers, où des bactéries dégradent la pollution ; les racines des roseaux gardent le massif aéré. Ce n’est pas un jardin à composer soi-même. Pour une maison, seuls les modèles agréés par le ministère sont admis. Chacun a ses propres règles de surface, de pose et d’entretien.
+2 m²/EHfiltre vertical du Jardin d’Assainissement Roseaux (Aquatiris)
+3 m²/EHfiltres vertical et horizontal de la Phytostation (InphytO)
+10 ansdélai indicatif avant le raclage des dépôts du filtre vertical
+Combien coûte une phytoépuration ?
+Pour une maison de 5 pièces principales (5 équivalents-habitants, EH), les deux fabricants dont j’ai lu les guides annoncent un investissement de 8 585 € HT et de 9 614 € HT. Si les travaux relèvent de la TVA à 10 % (logement de plus de 2 ans, matériel fourni et posé par l’entreprise), cela donne environ 9 400 à 10 600 € TTC. En construction neuve, à 20 %, comptez environ 10 300 à 11 500 € TTC.
+Coûts publiés par les fabricants dans le guide d’utilisation déposé avec l’agrément (montants HT). Conversion TTC : notre calcul.
+Modèle 5 EH
+Investissement annoncé
+TTC à 10 %
+TTC à 20 %
+Entretien sur 15 ans annoncé
+Jardin d’Assainissement Roseaux, filtre vertical seul (Aquatiris, guide de septembre 2023)
+8 585 € HT
+9 444 €
+10 302 €
+315 € HT
+Phytostation, filtres vertical et horizontal (InphytO, guide du 27/09/2024)
+9 614 € HT
+10 575 €
+11 537 €
+207 € HT (un raclage)
+Ce sont des chiffres de fabricants, pas des devis. Le prix réel dépend du terrassement, de la longueur des canalisations, d’une éventuelle pompe de relevage et de la dépose de l’ancienne installation. Ils restent dans la fourchette de 8 000 à 14 000 € que je retiens pour le prix d’un assainissement individuel par filtre planté.
+Budget complet d’une réhabilitation en 5 pièces principales
+Estimation indicative TTC, résidence principale de plus de 2 ans (TVA à 10 %). Contrôles : minimum et maximum de notre relevé des 31 SPANC ci-dessous.
+Poste
+Bas
+Haut
+D’où vient le chiffre
+Étude de sol et de filière
+350 €
+800 €
+Notre page étude de sol
+Phytoépuration 5 EH
+9 444 €
+10 575 €
+Tableau ci-dessus
+Contrôles de conception et de réalisation
+126 €
+380 €
+Pays de Pouzauges, Pays d’Ancenis
+Total sans dépose
+9 920 €
+11 755 €
+Somme des lignes
+Dépose de l’ancien système, si nécessaire
++ 2 000 €
++ 5 000 €
+La Maison Saint-Gobain
+Sans électricité, la phytoépuration ouvre droit à l’éco-prêt à taux zéro pour une réhabilitation (jusqu’à 10 000 €, résidence principale achevée depuis plus de 2 ans). Voir les autres aides à l’assainissement.
+Quelle surface et quelle pente faut-il pour une phytoépuration ?
+Environ 2 à 3 m² par pièce principale, selon le modèle : 10 m² pour une maison de 5 pièces avec le filtre vertical seul d’Aquatiris, 15,5 m² avec les deux filtres de la Phytostation. Il faut aussi garder les distances fixées par l’agrément : 5 m des habitations jusqu’à 5 EH, 10 m de 6 à 12 EH.
+Surfaces utiles des filtres (zone de drainage comprise pour le filtre horizontal) tirées des avis d’agrément ; la capacité en EH correspond au nombre de pièces principales. Le guide de la Phytostation donne un filtre horizontal un peu plus petit (6,5 m² en 5 pièces).
+Pièces principales
+Jardin d’Assainissement Roseaux (filtre vertical)
+Phytostation (vertical + horizontal)
+Distance aux habitations
+3
+6 m²
+5,1 + 4 = 9,1 m²
+5 m
+4
+8 m²
+6,9 + 5,2 = 12,1 m²
+5 m
+5
+10 m²
+8,7 + 6,8 = 15,5 m²
+5 m
+6
+12 m²
+10 + 8,1 = 18,1 m²
+10 m
+La pente compte autant que la surface. Sans pompe, le Jardin d’Assainissement demande une pente naturelle de plus de 2 % (modèles jusqu’à 10 EH) et la Phytostation une pente descendante d’au moins 5 %. Sinon, une pompe de relevage s’ajoute : la Phytostation l’estime entre 9 et 56 kWh par an selon le modèle.
+Quelles démarches avec le SPANC pour une phytoépuration ?
+Les mêmes que pour toute installation neuve ou réhabilitée : le SPANC examine votre projet avant les travaux, puis vérifie le chantier sur place. Pour un permis de construire, son attestation de conformité du projet doit être jointe à la demande. Les deux contrôles coûtent de 126 à 380 € selon votre intercommunalité.
+Étude de sol et de filière : un bureau d’études vérifie que le terrain convient (surface, pente, nappe) et dimensionne le modèle.
+Examen de la conception : vous déposez le dossier au SPANC. Il vérifie que le modèle est agréé, adapté à la parcelle et bien dimensionné, puis vous remet un rapport (arrêté du 27 avril 2012).
+Travaux : seulement après un avis favorable. Prévenez le SPANC du début du chantier, selon son règlement.
+Vérification de l’exécution : visite sur place avant remblayage des canalisations. Le SPANC remet un rapport qui atteste la conformité ou liste les corrections.
+Mise en route : laissez les roseaux s’installer. La Phytostation prévoit 5 semaines avant le premier rejet.
+Ce que facturent les 31 SPANC qui publient leurs tarifs
+Sur les 37 SPANC de Loire-Atlantique et de Vendée, 31 publient le prix des deux contrôles. Le total va de 126 € à 380 €, soit 3 fois plus selon l’intercommunalité. La valeur médiane est de 239 € en Loire-Atlantique (16 SPANC) et de 170 € en Vendée (15 SPANC). Deux SPANC publient en HT, les autres en TTC ou sans le préciser : ces médianes sont des ordres de grandeur. Six SPANC ne publient pas ces tarifs : Nantes Métropole, La Roche-sur-Yon Agglomération, Terres de Montaigu, Pays des Herbiers, Pays de la Châtaigneraie et L’Île-d’Yeu. Demandez-les avant de déposer votre dossier.
+Voir les 31 SPANC, du moins cher au plus cher
+Derniers tarifs publiés par chaque collectivité, relevés en octobre et novembre 2026 (la grille date de 2021 à 2026 selon le SPANC, année sur chaque fiche), installation de 20 EH au plus (installation neuve quand le SPANC distingue). HT ou TTC selon ce que publie le SPANC ; « HT » quand il le précise. Relevé Repères Assainissement, données ouvertes.
+SPANC
+Conception
+Réalisation
+Total
+Pays de Pouzauges (85)
+48 €
+78 €
+126 €
+Les Sables d’Olonne Agglomération (85)
+40 €
+100 €
+140 €
+Sud Vendée Littoral (85)
+60 €
+90 €
+150 €
+Vendée Sèvre Autise (85)
+forfait unique
+compris
+150 €
+Pays des Achards (85)
+55 €
+99 €
+154 €
+Pays de Fontenay-Vendée (85)
+60 €
+100 €
+160 €
+CC de Nozay (44)
+68,59 €
+93,54 €
+162,13 €
+Océan Marais de Monts (85)
+60 €
+110 €
+170 €
+Pays de Mortagne (85)
+70 €
+100 €
+170 €
+Île de Noirmoutier (85)
+75 €
+100 €
+175 €
+Pays de Saint-Gilles-Croix-de-Vie (85)
+60 €
+125 €
+185 €
+CARENE – Saint-Nazaire Agglomération (44)
+114,49 € HT
+80,14 € HT
+194,63 € HT
+Châteaubriant-Derval (44)
+85 €
+112 €
+197 €
+Challans-Gois Communauté (85)
+70 €
+128 €
+198 €
+Sud Retz Atlantique (44)
+100 €
+100 €
+200 €
+Vie et Boulogne (85)
+75 €
+125 €
+200 €
+Cap Atlantique (44)
+102,49 €
+102,49 €
+204,98 €
+Pays de Chantonnay (85)
+60 €
+145 €
+205 €
+Clisson Sèvre et Maine Agglo (44)
+95 €
+115 €
+210 €
+Pays de Saint-Fulgent-Les Essarts (85)
+70 €
+145 €
+215 €
+Sud Estuaire (44)
+102 €
+118 €
+220 €
+Grand Lieu Communauté (44)
+105 €
+130 €
+235 €
+Pays de Pontchâteau – Saint-Gildas-des-Bois (44)
+116 €
+127 €
+243 €
+Estuaire et Sillon (44)
+115 €
+135 €
+250 €
+Redon Agglomération (communes du 44) (44)
+120 € HT
+130 € HT
+250 € HT
+Erdre et Gesvres (44)
+96 €
+166 €
+262 €
+Pornic Agglo Pays de Retz (44)
+125 €
+153 €
+278 €
+Vendée Grand Littoral (85)
+97,70 €
+183,60 €
+281,30 €
+Sèvre et Loire (44)
+140 €
+160 €
+300 €
+Pays de Blain Communauté (44)
+175 €
+190 €
+365 €
+Pays d’Ancenis (COMPA) (44)
+210 €
+170 €
+380 €
+Les redevances 2027 se votent en décembre : je mettrai ce tableau à jour à leur publication. Le fichier complet est en données ouvertes (CSV). Votre SPANC : recherche par commune en Loire-Atlantique ou en Vendée.
+Quel entretien demande une phytoépuration ?
+Trois gestes réguliers (désherber, couper les roseaux une fois par an, surveiller les regards) et un raclage des dépôts du filtre vertical environ tous les 10 ans. Sur les modèles à deux lits, on change en plus de lit chaque semaine. Il n’y a pas de fosse à vidanger sur les modèles qui reçoivent directement les eaux usées.
+Calendrier tiré des guides d’utilisation des deux modèles
+Geste
+Jardin d’Assainissement Roseaux
+Phytostation
+Désherbage
+Désherbage à la main chaque mois de mars à octobre, plus souvent la 1re année
+Dès l’apparition des herbes ; désherbage complet au début du printemps
+Coupe des roseaux
+1 fois par an, fin mars à début avril, à 5-10 cm des graviers
+1 fois par an, en général en mars, au niveau de la grille ; fauche possible du filtre vertical en fin d’automne
+Raclage des dépôts
+Vers 10 cm de dépôts, soit environ tous les 10 ans
+Tous les 10 ans ou dès 10 cm de dépôts
+Regards et pompe
+Regard de répartition vu chaque semaine ; pompe vérifiée 2 fois par an
+Regards vus chaque trimestre ; pompe au moins chaque trimestre
+Sur le Jardin d’Assainissement, l’alternance se fait en tournant une vanne à la main chaque semaine : un lit reçoit les eaux pendant que l’autre se repose. Notez chaque geste dans le carnet d’entretien, car le contrôle périodique du SPANC vérifie aussi l’entretien (voir le contrôle du SPANC).
+Peut-on construire soi-même sa phytoépuration ?
+Oui avec certains modèles, non avec d’autres : c’est l’agrément du modèle qui décide. Un filtre planté « maison » qui ne suit pas un modèle agréé ne sera pas validé par le SPANC.
+Jardin d’Assainissement (Aquatiris) : l’autoconstruction est permise, mais l’expert local du fabricant contrôle le chantier et doit le valider avant la mise en service. Sans son certificat, pas de mise en route.
+Phytostation (InphytO) : le guide de 2024 réserve la pose et la mise en route au fabricant ou à ses installateurs formés et certifiés. Seul l’entretien peut être fait par l’usager.
+Avant de vous lancer, demandez au SPANC s’il accepte un dossier d’autoconstruction et à quelles conditions : c’est lui qui vérifiera l’exécution.
+Quels sont les inconvénients de la phytoépuration ?
+Elle prend de la place, doit être clôturée, demande un geste chaque semaine et ne se pose pas dans une nappe d’eau.
+La place : 10 à 15,5 m² de filtres pour 5 pièces, plus 5 m au moins jusqu’à la maison et 3 m jusqu’à une voie ou un parking (Aquatiris).
+La sécurité : les bassins sont à l’air libre. Les deux avis d’agrément imposent une grille sur le filtre vertical (maille de 55 mm au plus) et une clôture permanente d’au moins 0,80 m avec un portillon fermé.
+Le temps d’entretien : une vanne à tourner chaque semaine sur les modèles à deux lits, un désherbage régulier (chaque mois de mars à octobre pour Aquatiris), une coupe par an.
+La nappe : les deux avis d’agrément excluent la pose en présence d’une nappe. Le guide de la Phytostation prévoit de surélever les filtres quand elle est proche. L’étude de sol tranchera.
+Le choix des installateurs : un modèle posé uniquement par le réseau du fabricant vous laisse moins de devis à comparer.
+Les absences : avant chaque absence de plus d’une semaine, la Phytostation demande de fermer la vanne entre les deux filtres.
+Ce que j’en retiensSur un terrain qui a la place et une pente naturelle, la phytoépuration est une des rares solutions qui fonctionnent à la fois sans électricité et, selon le modèle, sans fosse à vidanger. Sur une petite parcelle ou en zone humide, mieux vaut regarder ailleurs.
+Phytoépuration, micro-station ou filtre compact : que choisir ?
+Choisissez la phytoépuration si vous avez une quinzaine de m² libres et de la pente, la micro-station si la place manque vraiment, le filtre compact entre les deux. La micro-station consomme en continu et n’ouvre pas droit à l’éco-PTZ.
+Valeurs reprises de cette page et de notre comparatif micro-station / filtre compact
+Critère
+Phytoépuration
+Micro-station
+Filtre compact
+Prix pour 5 EH
+≈ 9 400 à 11 500 € TTC
+8 000 à 11 000 €
+8 000 à 12 000 €
+Place
+10 à 15,5 m² + distances
+Très faible
+Environ 5 à 20 m²
+Électricité
+Aucune si la pente suffit
+En continu
+Aucune, sauf relevage
+Vidange
+Aucune fosse sur certains modèles ; raclage vers 10 ans
+Plus fréquente qu’une fosse
+Fosse à vidanger
+Éco-PTZ
+Oui
+Non
+Oui
+Le détail des deux autres dispositifs est dans notre comparatif micro-station ou filtre compact, et toutes les solutions dans le choix de la filière.
+Questions fréquentes
+Faut-il une fosse septique avec une phytoépuration ?
+Pas avec les deux modèles étudiés : le Jardin d’Assainissement Roseaux et la Phytostation reçoivent toutes les eaux usées de la maison directement sur le filtre vertical. D’autres modèles agréés gardent une fosse toutes eaux en amont : vérifiez la fiche d’agrément du modèle proposé.
+Une phytoépuration sent-elle mauvais ?
+C’est le risque que l’agrément encadre : l’avis de la Phytostation fixe une distance aux habitations pour limiter les nuisances, notamment olfactives. Elle est de 5 m jusqu’à 5 EH et de 10 m de 6 à 12 EH, comme pour le Jardin d’Assainissement.
+Une phytoépuration convient-elle à une résidence secondaire ?
+Oui. Les deux avis d’agrément l’admettent. Aquatiris précise qu’aucun réglage n’est nécessaire ; la Phytostation demande de fermer la vanne entre les filtres avant une absence de plus d’une semaine. L’éco-PTZ, lui, est réservé aux résidences principales.
+La phytoépuration est-elle éligible à l’éco-PTZ ?
+Oui. L’éco-PTZ finance la réhabilitation d’un assainissement individuel par un dispositif qui ne consomme pas d’énergie, jusqu’à 10 000 €. Si votre projet a besoin d’une pompe de relevage, faites confirmer l’éligibilité par la banque avant de signer.

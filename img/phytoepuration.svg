@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-labelledby="t d">
+<title id="t">Comment fonctionne une phytoépuration agréée</title>
+<desc id="d">Les eaux usées arrivent, selon le modèle, directement ou après une fosse toutes eaux, sur un filtre vertical planté de roseaux, divisé sur certains modèles en deux lits alimentés en alternance. Certains modèles ajoutent un filtre horizontal. L’eau traitée est ensuite évacuée. Pour 5 pièces principales : 10 à 15,5 m² de filtres, 5 m au moins des habitations, aucune électricité si la pente suffit.</desc>
+<defs><clipPath id="c"><rect width="720" height="400" rx="18"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0e7c86"/></marker></defs>
+<g clip-path="url(#c)" font-family="Arial,Helvetica,sans-serif">
+<rect width="720" height="400" fill="#f5fafb"/>
+<text x="30" y="42" font-size="22" font-weight="700" fill="#13232b">Phytoépuration : le trajet de l’eau</text>
+<text x="30" y="66" font-size="13.5" fill="#3d525c">Modèles agréés pour une maison (jusqu’à 20 équivalents-habitants)</text>
+<rect x="30" y="92" width="150" height="120" rx="12" fill="#fff" stroke="#dde8ea" stroke-width="2"/>
+<text x="105" y="122" font-size="15" font-weight="700" fill="#13232b" text-anchor="middle">Eaux usées</text>
+<text x="105" y="146" font-size="12.5" fill="#3d525c" text-anchor="middle">de toute la maison</text>
+<text x="105" y="176" font-size="12.5" fill="#3d525c" text-anchor="middle">Fosse en amont :</text>
+<text x="105" y="194" font-size="12.5" font-weight="700" fill="#b5600b" text-anchor="middle">selon le modèle</text>
+<line x1="184" y1="152" x2="214" y2="152" stroke="#0e7c86" stroke-width="3" marker-end="url(#a)"/>
+<rect x="220" y="92" width="200" height="120" rx="12" fill="#e8f6ee" stroke="#0e7c86" stroke-width="2"/>
+<text x="320" y="118" font-size="15" font-weight="700" fill="#0e7c86" text-anchor="middle">Filtre vertical</text>
+<text x="320" y="140" font-size="12.5" fill="#3d525c" text-anchor="middle">2 lits alternés sur certains modèles</text>
+<rect x="238" y="152" width="78" height="44" rx="8" fill="#fff" stroke="#0e7c86" stroke-width="1.5"/>
+<text x="277" y="171" font-size="12" font-weight="700" fill="#13232b" text-anchor="middle">Lit 1</text>
+<text x="277" y="187" font-size="11" fill="#3d525c" text-anchor="middle">alimenté</text>
+<rect x="324" y="152" width="78" height="44" rx="8" fill="#f5fafb" stroke="#9fb8bd" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="363" y="171" font-size="12" font-weight="700" fill="#13232b" text-anchor="middle">Lit 2</text>
+<text x="363" y="187" font-size="11" fill="#3d525c" text-anchor="middle">au repos</text>
+<line x1="424" y1="152" x2="454" y2="152" stroke="#0e7c86" stroke-width="3" marker-end="url(#a)"/>
+<rect x="460" y="92" width="110" height="120" rx="12" fill="#fff" stroke="#dde8ea" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="515" y="122" font-size="14" font-weight="700" fill="#13232b" text-anchor="middle">Filtre</text>
+<text x="515" y="140" font-size="14" font-weight="700" fill="#13232b" text-anchor="middle">horizontal</text>
+<text x="515" y="170" font-size="12" fill="#3d525c" text-anchor="middle">sur certains</text>
+<text x="515" y="186" font-size="12" fill="#3d525c" text-anchor="middle">modèles</text>
+<line x1="574" y1="152" x2="604" y2="152" stroke="#0e7c86" stroke-width="3" marker-end="url(#a)"/>
+<rect x="610" y="92" width="84" height="120" rx="12" fill="#e6f6f6" stroke="#0e7c86" stroke-width="2"/>
+<text x="652" y="140" font-size="13" font-weight="700" fill="#0e7c86" text-anchor="middle">Eau</text>
+<text x="652" y="158" font-size="13" font-weight="700" fill="#0e7c86" text-anchor="middle">traitée</text>
+<text x="652" y="180" font-size="11.5" fill="#3d525c" text-anchor="middle">évacuée</text>
+<text x="30" y="250" font-size="15" font-weight="700" fill="#13232b">Pour une maison de 5 pièces principales</text>
+<rect x="30" y="266" width="206" height="96" rx="12" fill="#fff" stroke="#dde8ea" stroke-width="2"/>
+<text x="133" y="302" font-size="22" font-weight="700" fill="#0e7c86" text-anchor="middle">10 à 15,5 m²</text>
+<text x="133" y="328" font-size="12.5" fill="#3d525c" text-anchor="middle">de filtres selon le modèle</text>
+<rect x="257" y="266" width="206" height="96" rx="12" fill="#fff" stroke="#dde8ea" stroke-width="2"/>
+<text x="360" y="302" font-size="22" font-weight="700" fill="#0e7c86" text-anchor="middle">5 m</text>
+<text x="360" y="328" font-size="12.5" fill="#3d525c" text-anchor="middle">au moins des habitations</text>
+<rect x="484" y="266" width="206" height="96" rx="12" fill="#fff" stroke="#dde8ea" stroke-width="2"/>
+<text x="587" y="302" font-size="22" font-weight="700" fill="#0e7c86" text-anchor="middle">0 kWh</text>
+<text x="587" y="328" font-size="12.5" fill="#3d525c" text-anchor="middle">si la pente suffit</text>
+<text x="30" y="386" font-size="11.5" fill="#6b7f87">Sources : avis d’agrément et guides Aquatiris (2023) et InphytO (2024), portail interministériel de l’ANC.</text>
+</g>
+</svg>
