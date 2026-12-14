@@ -4410,7 +4410,7 @@ Jardin d’Assainissement (Aquatiris) : l’autoconstruction est permise, mais 
 Phytostation (InphytO) : le guide de 2024 réserve la pose et la mise en route au fabricant ou à ses installateurs formés et certifiés. Seul l’entretien peut être fait par l’usager.
 Avant de vous lancer, demandez au SPANC s’il accepte un dossier d’autoconstruction et à quelles conditions : c’est lui qui vérifiera l’exécution.
 Quels sont les inconvénients de la phytoépuration ?
-Elle prend de la place, doit être clôturée, demande un geste chaque semaine et ne se pose pas dans une nappe d’eau.
+Elle prend de la place, doit être clôturée, demande un geste chaque semaine sur certains modèles et ne se pose pas dans une nappe d’eau.
 La place : 10 à 15,5 m² de filtres pour 5 pièces, plus 5 m au moins jusqu’à la maison et 3 m jusqu’à une voie ou un parking (Aquatiris).
 La sécurité : les bassins sont à l’air libre. Les deux avis d’agrément imposent une grille sur le filtre vertical (maille de 55 mm au plus) et une clôture permanente d’au moins 0,80 m avec un portillon fermé.
 Le temps d’entretien : une vanne à tourner chaque semaine sur les modèles à deux lits, un désherbage régulier (chaque mois de mars à octobre pour Aquatiris), une coupe par an.
@@ -4450,7 +4450,7 @@ Questions fréquentes
 Faut-il une fosse septique avec une phytoépuration ?
 Pas avec les deux modèles étudiés : le Jardin d’Assainissement Roseaux et la Phytostation reçoivent toutes les eaux usées de la maison directement sur le filtre vertical. D’autres modèles agréés gardent une fosse toutes eaux en amont : vérifiez la fiche d’agrément du modèle proposé.
 Une phytoépuration sent-elle mauvais ?
-C’est le risque que l’agrément encadre : l’avis de la Phytostation fixe une distance aux habitations pour limiter les nuisances, notamment olfactives. Elle est de 5 m jusqu’à 5 EH et de 10 m de 6 à 12 EH, comme pour le Jardin d’Assainissement.
+L’agrément encadre ce risque : l’avis de la Phytostation fixe une distance aux habitations pour limiter les nuisances, notamment olfactives. Elle est de 5 m jusqu’à 5 EH et de 10 m de 6 à 12 EH, comme pour le Jardin d’Assainissement.
 Une phytoépuration convient-elle à une résidence secondaire ?
 Oui. Les deux avis d’agrément l’admettent. Aquatiris précise qu’aucun réglage n’est nécessaire ; la Phytostation demande de fermer la vanne entre les filtres avant une absence de plus d’une semaine. L’éco-PTZ, lui, est réservé aux résidences principales.
 La phytoépuration est-elle éligible à l’éco-PTZ ?
