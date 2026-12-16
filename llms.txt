@@ -26,6 +26,7 @@ Guide indépendant édité par une entreprise individuelle. Il explique l’assa
 - [L’assainissement individuel en Loire-Atlantique](https://reperes-assainissement.fr/loire-atlantique): Les 17 SPANC de Loire-Atlantique, leurs tarifs, l’aide de Nantes Métropole, les pénalités et les repères locaux de l’assainissement individuel dans le 44.
 - [L’assainissement individuel en Vendée](https://reperes-assainissement.fr/vendee): Les 20 SPANC de Vendée (19 intercommunaux et L’Île-d’Yeu) avec leurs téléphones, les tarifs des contrôles, les aides des intercommunalités en 2026 et les prix constatés par la Charte ANC Vendée.
 - [À propos et méthode](https://reperes-assainissement.fr/a-propos): Qui écrit ce guide, comment les informations sont vérifiées et pourquoi le site est indépendant de tout SPANC, collectivité ou fabricant.
+- [Contact](https://reperes-assainissement.fr/contact): Écrire à Repères Assainissement : signaler un tarif ou une règle dépassés, poser une question sur un guide. Et qui contacter pour votre installation en 44 et 85.
 
 ## Fiches par SPANC et annuaires
 - [SPANC par commune en Vendée : trouvez le vôtre](https://reperes-assainissement.fr/spanc-par-commune-vendee): Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la vente et fiche détaillée. Tapez votre commune, la réponse s’affiche.
