@@ -322,3 +322,15 @@ input[type=text],input[type=email],input[type=tel],textarea{font:inherit;padding
 /* 16/11/2026 : demande de devis, retour visuel pendant la saisie et bouton pleine largeur sur mobile */
 .tool.lead .field input.ok{border-color:#1f9d55;box-shadow:inset 0 0 0 1px #1f9d55}
 @media(max-width:560px){.tool.lead .btn.cta{width:100%;justify-content:center;text-align:center}}
+/* 14/12/2026 : en-tête mobile étroit — le bouton Menu débordait de 29 px à 360 px (logo + outils + Menu trop larges) */
+@media (max-width:420px){
+  .site-header .wrap{gap:8px}
+  .logo{gap:8px;font-size:.98rem;min-width:0;line-height:1.2}
+  .logo svg{width:30px;height:30px}
+  .ux-tools{gap:4px}
+  .menu summary{padding:8px 12px}
+}
+@media (max-width:350px){
+  .logo{font-size:.86rem}
+  .logo svg{display:none}
+}

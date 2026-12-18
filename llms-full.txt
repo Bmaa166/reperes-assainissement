@@ -4156,9 +4156,9 @@ URL : https://reperes-assainissement.fr/phytoepuration
 Accueil›Filières›PhytoépurationPhytoépuration : prix, entretien et accord du SPANC en Loire-Atlantique et en Vendée
 L’assainissement par filtres plantés de roseaux, avec les chiffres des fabricants agréés et les tarifs des contrôles de 31 SPANC du 44 et du 85.
 Par Repères AssainissementMis à jour le 18/12/2026Lecture : 10 min
-La phytoépuration épure les eaux usées par des filtres de graviers plantés de roseaux, sans électricité si le terrain a assez de pente. Pour 5 pièces principales, deux fabricants agréés annoncent 8 585 à 9 614 € HT, soit environ 9 400 à 10 600 € TTC en rénovation. Prévoyez 10 à 15,5 m² de filtres et l’accord du SPANC avant travaux.
+La phytoépuration épure les eaux usées par des filtres de graviers plantés de roseaux, sans électricité si la pente suffit. Pour 5 pièces principales, comptez d’environ 9 400 € TTC (prix d’un fabricant, hors raccordements) à 14 000 € TTC (repère vendéen de 2024). Prévoyez 10 à 15,5 m² de filtres et l’accord du SPANC avant travaux.
 En bref
-Prix : 8 585 à 9 614 € HT pour un modèle 5 EH, selon le fabricant, avant étude de sol et contrôles du SPANC.
+Prix : 8 585 à 9 614 € HT pour un modèle 5 EH chez les fabricants, hors raccordements ; 11 500 à 14 000 € TTC selon la charte ANC de Vendée. Étude de sol et contrôles du SPANC en plus.
 Contrôles du SPANC (conception + réalisation) : de 126 à 380 € selon l’intercommunalité, environ 200 € en valeur médiane sur 31 SPANC.
 Entretien : désherbage, coupe des roseaux une fois par an, raclage des dépôts environ tous les 10 ans.
 Autoconstruction : permise ou interdite selon l’agrément du modèle choisi.
@@ -4177,7 +4177,7 @@ L’eau traverse les graviers, où des bactéries dégradent la pollution ; les
 10 ansdélai indicatif avant le raclage des dépôts du filtre vertical
 Combien coûte une phytoépuration ?
 Pour une maison de 5 pièces principales (5 équivalents-habitants, EH), les deux fabricants dont j’ai lu les guides annoncent un investissement de 8 585 € HT et de 9 614 € HT. Si les travaux relèvent de la TVA à 10 % (logement de plus de 2 ans, matériel fourni et posé par l’entreprise), cela donne environ 9 400 à 10 600 € TTC. En construction neuve, à 20 %, comptez environ 10 300 à 11 500 € TTC.
-Coûts publiés par les fabricants dans le guide d’utilisation déposé avec l’agrément (montants HT). Conversion TTC : notre calcul.
+Coûts publiés par les fabricants dans le guide d’utilisation déposé avec l’agrément (montants HT). Le raccordement en amont et en aval des filtres n’est pas compris. Conversion TTC : notre calcul.
 Modèle 5 EH
 Investissement annoncé
 TTC à 10 %
@@ -4193,8 +4193,8 @@ Phytostation, filtres vertical et horizontal (InphytO, guide du 27/09/2024)
 10 575 €
 11 537 €
 207 € HT (un raclage)
-Ce sont des chiffres de fabricants, pas des devis. Le prix réel dépend du terrassement, de la longueur des canalisations, d’une éventuelle pompe de relevage et de la dépose de l’ancienne installation. Ils restent dans la fourchette de 8 000 à 14 000 € que je retiens pour le prix d’un assainissement individuel par filtre planté.
-Budget complet d’une réhabilitation en 5 pièces principales
+Ce sont des chiffres de fabricants, pas des devis, et les deux guides excluent les canalisations entre la maison, les filtres et le rejet. Le repère local est plus élevé : en novembre 2024, la charte ANC de Vendée indiquait 11 500 à 14 000 € TTC pour un filtre planté de 5 EH « sans contrainte particulière », sans détailler ce qui est compris. Le terrassement, une pompe de relevage ou la dépose de l’ancienne installation font encore varier la facture. Pour comparer avec les autres solutions, voir le prix d’un assainissement individuel.
+Quel budget prévoir pour une réhabilitation en 5 pièces principales ?
 Estimation indicative TTC, résidence principale de plus de 2 ans (TVA à 10 %). Contrôles : minimum et maximum de notre relevé des 31 SPANC ci-dessous.
 Poste
 Bas
@@ -4205,16 +4205,20 @@ D’où vient le chiffre
 800 €
 Notre page étude de sol
 Phytoépuration 5 EH
-9 444 €
-10 575 €
-Tableau ci-dessus
+9 444 €
+14 000 €
+Bas : fabricant le moins cher, hors raccordements. Haut : charte ANC de Vendée
+Canalisations en amont et en aval
+Sur devis
+Sur devis
+Exclues des prix fabricants ; non précisé par la charte
 Contrôles de conception et de réalisation
 126 €
 380 €
 Pays de Pouzauges, Pays d’Ancenis
-Total sans dépose
+Total hors raccordements et hors dépose
 9 920 €
-11 755 €
+15 180 €
 Somme des lignes
 Dépose de l’ancien système, si nécessaire
 + 2 000 €
@@ -4420,13 +4424,13 @@ Les absences : avant chaque absence de plus d’une semaine, la Phytostation de
 Ce que j’en retiensSur un terrain qui a la place et une pente naturelle, la phytoépuration est une des rares solutions qui fonctionnent à la fois sans électricité et, selon le modèle, sans fosse à vidanger. Sur une petite parcelle ou en zone humide, mieux vaut regarder ailleurs.
 Phytoépuration, micro-station ou filtre compact : que choisir ?
 Choisissez la phytoépuration si vous avez une quinzaine de m² libres et de la pente, la micro-station si la place manque vraiment, le filtre compact entre les deux. La micro-station consomme en continu et n’ouvre pas droit à l’éco-PTZ.
-Valeurs reprises de cette page et de notre comparatif micro-station / filtre compact
+Valeurs reprises de cette page et de notre comparatif micro-station / filtre compact. Pour la phytoépuration, le bas de la fourchette est un prix de fabricant hors raccordements
 Critère
 Phytoépuration
 Micro-station
 Filtre compact
 Prix pour 5 EH
-≈ 9 400 à 11 500 € TTC
+≈ 9 400 à 14 000 € TTC
 8 000 à 11 000 €
 8 000 à 12 000 €
 Place
