@@ -421,7 +421,7 @@ SPANC du Pays d’Ancenis (44) | 209 | 209 | 221 | 239 |
 SPANC d’Erdre et Gesvres (44) | 190 | 210 | 217 | 225 | 
 SPANC de Vie et Boulogne (85) | 260 | 278 | 330 | 380 | 
 Le Petit Vidangeur, entreprise agréée dans le 44 | 220 | 242 | 264 | non affiché | 
-TTC, sauf Vie et Boulogne, dont la grille ne précise pas HT ou TTC. Pays d’Ancenis : tarifs mis à jour le 15 septembre 2026. Erdre et Gesvres : prix valables depuis le 4 août 2025, à faire confirmer. Vie et Boulogne : grille au 1er janvier 2026.
+TTC, sauf Vie et Boulogne, dont la grille ne précise pas HT ou TTC. Pays d’Ancenis : tarifs mis à jour le 15 septembre 2026. Erdre et Gesvres : prix du 4 août 2025, garantis pour l’année 2025 : faites-les confirmer. Vie et Boulogne : grille au 1er janvier 2026.
 En Vendée, la CAPEB (syndicat d’artisans du bâtiment) donnait en 2024 un repère de 280 à 350 € par vidange. Entre le tarif le plus bas pour 3 m³ et le haut de ce repère, l’écart est de 141 €. Demandez donc deux prix.
 Est-ce moins cher de passer par le SPANC ?
 Dans nos relevés du 44, oui : 209 et 210 € pour 3 m³, contre 242 € chez le vidangeur qui affiche ses prix. Le SPANC négocie un tarif pour tout son territoire. Vous commandez auprès de lui, et l’entreprise retenue vient chez vous.
@@ -432,7 +432,7 @@ Votre SPANC n’est pas dans le tableau ? Trouvez son téléphone dans la liste 
 Quels suppléments peuvent s’ajouter ?
 L’urgence, le déplacement pour rien et les ouvrages en plus. Voici ce que facturent les deux SPANC du 44 :
 Supplément | Pays d’Ancenis | Erdre et Gesvres | 
-Vidange en urgence, 3 m³ | 253 € au lieu de 209 € | 240 € au lieu de 210 €, sous 48 h | 
+Vidange en urgence, 3 m³ | 253 €, seulement si l’installation est totalement bouchée | 240 € au lieu de 210 €, sous 48 h | 
 Camion venu pour rien (absent, ouvrage inaccessible) | 97 € | 175 € | 
 Bac à graisse | 44 € par ouvrage annexe | 168 € s’il est vidé seul | 
 Poste de relevage | 44 € par ouvrage annexe | 155 € | 
@@ -440,7 +440,7 @@ Le plus évitable est le déplacement pour rien. La veille, dégagez les regards
 Tous les combien faut-il vidanger ?
 Quand la hauteur de boues dépasse 50 % du volume utile de la fosse (arrêté du 7 septembre 2009, article 15). La règle « au moins tous les 4 ans » vient d’un arrêté de 1996, abrogé : on la lit encore partout, mais elle ne s’applique plus. Si on vous l’oppose, demandez d’abord une mesure des boues.
 Pour les micro-stations et filtres compacts, l’avis d’agrément du modèle fixe le seuil, souvent autour de 30 % du décanteur. La notice du fabricant l’indique.
-Espacer les vidanges compte plus que gagner 20 € sur une facture. À 242 €, une vidange tous les 5 ans revient à 48 € par an ; tous les 3 ans, à 81 €.
+Tant que les boues restent sous 50 %, espacer les vidanges compte plus que gagner 20 € sur une facture. À 242 €, une vidange tous les 5 ans revient à 48 € par an ; tous les 3 ans, à 81 €.
 Que faire le jour de la vidange ?
 Préparez surtout la remise en eau : elle est souvent à votre charge. Le SPANC d’Erdre et Gesvres donne ces consignes :
 Remplissez la cuve tout de suite, au tuyau d’arrosage, au moins aux deux tiers. Une fosse vide peut se déformer ou remonter sous la pression de l’eau du sol. Seules les fosses étanches ne se remplissent pas.
