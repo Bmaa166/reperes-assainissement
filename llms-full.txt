@@ -142,7 +142,7 @@ Fourchettes relevées dans les tarifs publiés par des SPANC de Loire-Atlantique
 Étude de sol et de filière 350 à 800 € (souvent autour de 600 €) Avant le projet ; exigée par de nombreux SPANC
 Redevance du SPANC : contrôle de conception 40 à 210 € Avant les travaux
 Redevance du SPANC : contrôle de bonne exécution 78 à 190 € Pendant les travaux, avant remblaiement
-Contrôle du SPANC pour une vente de 98 à 310 € Si le rapport a plus de 3 ans
+Contrôle du SPANC pour une vente de 80 à 310 € Si le rapport a plus de 3 ans
 Dépose de l’ancien système 2 000 à 5 000 € Selon la complexité (repère d’une seule source)
 Ce que coûte l’installation sur la durée
 Le prix d’achat ne dit pas tout. Une installation se garde des décennies, et les coûts de fonctionnement changent le classement des filières.
@@ -279,7 +279,7 @@ Une maison qui n’est pas raccordée au tout-à-l’égout ne se vend pas sans 
 1 mois délai du notaire pour informer le SPANC de la vente
 Côté vendeur : ce qu’il faut fournir
 Le document établi par le SPANC après contrôle de l’installation, daté de moins de 3 ans au jour de la signature de l’acte (le délai court depuis la date de la visite).
-S’il est absent ou trop ancien, le contrôle est à la charge du vendeur : comptez de 98 à 310 € selon les territoires.
+S’il est absent ou trop ancien, le contrôle est à la charge du vendeur : comptez de 80 à 310 € selon les territoires.
 Ce document est joint au dossier de diagnostic technique annexé à la promesse ou, à défaut, à l’acte de vente.
 Sans document valide, le vendeur ne peut pas s’exonérer de la garantie des vices cachés sur ce point.
 Uniquement le SPANC Aucun diagnostiqueur immobilier n’est habilité à faire ce contrôle. Le SPANC peut confier les visites à un prestataire, mais le document reste celui du SPANC.
@@ -354,7 +354,7 @@ Q : Peut-on refuser la visite du SPANC ?
 R : Le refus expose à la même pénalité que l’absence de travaux : une somme au moins égale à la redevance, majorable jusqu’à 400 %.
 
 Q : Combien coûte un contrôle du SPANC ?
-R : Cela dépend du territoire. Dans les SPANC de Loire-Atlantique et de Vendée que j’ai relevés : 40 à 210 € pour la conception, 78 à 190 € pour la bonne exécution, de 98 à 310 € pour une vente, et pour le contrôle périodique soit un forfait (environ 75 à 190 €), soit une redevance annuelle (environ 15 à 55 € par an).
+R : Cela dépend du territoire. Dans les SPANC de Loire-Atlantique et de Vendée que j’ai relevés : 40 à 210 € pour la conception, 78 à 190 € pour la bonne exécution, de 80 à 310 € pour une vente, et pour le contrôle périodique soit un forfait (environ 75 à 190 €), soit une redevance annuelle (environ 15 à 55 € par an).
 
 Q : Y a-t-il des dérogations en zone rurale ?
 R : Non : la réglementation ne prévoit aucune dérogation aux travaux, même en zone rurale ou de montagne, selon une réponse ministérielle publiée en janvier 2023.
@@ -643,10 +643,10 @@ Si vous repérez une information dépassée, écrivez-moi : je corrige et je cit
 ## SPANC Nantes Métropole : tarifs, contact, aides
 URL : https://reperes-assainissement.fr/spanc/nantes-metropole
 
-Accueil › Loire-Atlantique › Nantes Métropole Le SPANC de Nantes Métropole
-Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Nantes Métropole (Loire-Atlantique).
-Par Repères Assainissement Mis à jour le 21/10/2026 Lecture : 5 min
-En bref
+Accueil › Loire-Atlantique › Nantes Métropole SPANC de Nantes Métropole (Nantes, Saint-Herblain, Rezé…)
+Assainissement individuel à Nantes et dans la métropole (Loire-Atlantique) : contact du SPANC, tarifs des contrôles, fréquence, aides et pénalités. Ce SPANC couvre notamment Nantes, Saint-Herblain et Rezé. Fosse septique, fosse toutes eaux ou micro-station : toute installation non raccordée au tout-à-l’égout relève de ce service. Pour vider une fosse septique, voir les vidangeurs agréés en Loire-Atlantique .
+Par Repères Assainissement Mis à jour le 23/12/2026 Lecture : 5 min
+En bref Contrôle en cas de vente : 79,65 € HT pour un logement de particulier (2026).
 Contrôle périodique : environ tous les 10 ans.
 Une aide locale aux travaux existe : voir les conditions ci-dessous.
 Téléphone du service : 02 40 95 99 09.
@@ -655,14 +655,16 @@ Contacter le SPANC
 Tarifs des contrôles
 Fréquence des contrôles
 Aides aux travaux
+Faire valider et contrôler vos travaux
 Chiffres locaux
 Communes concernées
+Intercommunalités voisines
 Nantes Métropole fait partie des intercommunalités de Loire-Atlantique qui gèrent leur propre service public d’assainissement non collectif. Cette fiche rassemble ce que la collectivité publie : coordonnées, tarifs, fréquence des contrôles, aides et pénalités. Chaque information renvoie à sa source en bas de page.
 Contacter le SPANC
 Le SPANC est le service public qui contrôle les installations d’assainissement individuel. Sur Nantes Métropole, c’est lui qui valide un projet, vérifie les travaux, contrôle les installations existantes et délivre le rapport exigé pour une vente.
 Coordonnées publiées par la collectivité. Vérifiez les horaires avant de vous déplacer.
-Service Service public de l'assainissement non collectif (SPANC) de Nantes Métropole, service contrôles, DOPEA
-Mode de gestion Régie (opérateur public de l'assainissement, DOPEA)
+Service Service public de l’assainissement non collectif (SPANC) de Nantes Métropole, service contrôles, DOPEA
+Mode de gestion Régie (opérateur public de l’assainissement, DOPEA)
 Téléphone 02 40 95 99 09
 E-mail spanc@nantesmetropole.fr
 Adresse Nantes Métropole, 2 cours du Champ de Mars, 44923 Nantes Cedex 9
@@ -671,47 +673,79 @@ Tarifs des contrôles
 Tarifs 2026 (voir le détail HT/TTC), tels que publiés par la collectivité.
 Contrôle de conception —
 Contrôle de réalisation (bonne exécution) —
-Contrôle périodique de bon fonctionnement 22,86 € HT / 25,145 € TTC par semestre (redevance SPANC finançant le contrôle des installations neuves et existantes)
-Contrôle en cas de vente —
+Contrôle périodique de bon fonctionnement 22,86 € HT / 25,15 € TTC par semestre (redevance SPANC finançant le contrôle des installations neuves et existantes)
+Contrôle en cas de vente 79,65 € HT (contrôle d’une installation de particulier)
 Contre-visite —
-Catalogue « Tarifs eau et assainissement 2026 » (délibération des 11-12 décembre 2025, applicable au 01/01/2026) : seule la redevance semestrielle est listée, aucun tarif unitaire de contrôle. En cas de vente, si le dernier contrôle a moins de 3 ans, le vendeur annexe le rapport existant ; sinon, contacter le SPANC.
+Catalogue « Tarifs eau et assainissement 2026 » (délibération des 11-12 décembre 2025, applicable au 01/01/2026) : la redevance semestrielle. Le rapport annuel eau 2025 de la métropole donne le prix d’un contrôle de particulier lors d’une vente : 79,65 € HT au 01/01/2026. En cas de vente, si le dernier contrôle a moins de 3 ans, le vendeur annexe le rapport existant ; sinon, contacter le SPANC.
 Pour comparer avec les autres territoires, voir les SPANC de Loire-Atlantique et le déroulé d’un contrôle .
 Fréquence des contrôles
 Environ tous les 10 ans. La loi fixe un maximum de 10 ans entre deux contrôles (article L2224-8 du CGCT) ; chaque SPANC choisit une fréquence inférieure ou égale dans son règlement.
 Aides aux travaux
-Aide de Nantes Métropole pour les installations jugées « non acceptables » par le SPANC : jusqu'à 65 % du montant de l'investissement sous conditions, avec des travaux éligibles plafonnés à 8 000 € HT.
-Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
+Aide de Nantes Métropole pour les installations jugées « non acceptables » par le SPANC : jusqu’à 65 % du montant de l’investissement sous conditions, avec des travaux éligibles plafonnés à 8 000 € HT selon la page officielle de la métropole (mise à jour en avril 2025 ; l’ANIL indique 10 500 € HT, à vérifier auprès du service).
+Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
+Faire valider et contrôler vos travaux
+Nantes Métropole demande une étude de sol et de filière avant de déposer le projet au SPANC. Après avis favorable, prévenez le service au moins une semaine avant la fin du chantier : le contrôle d’exécution a lieu avant le remblaiement des ouvrages.
+Pour l’aide financière, un formulaire de demande se télécharge sur la page officielle de la métropole. La redevance du SPANC est facturée tous les 6 mois.
 Chiffres locaux
-Environ 7 000 installations, population estimée à 13 500 habitants, taux de couverture ANC d'environ 2 % (2024)
-Communes concernées
+Environ 7 000 installations, population estimée à 13 500 habitants, taux de couverture ANC d’environ 2 % (2024)
+Assainissement individuel : les communes concernées
 24 communes dépendent de ce SPANC : Basse-Goulaine, Bouaye, Bouguenais, Brains, Carquefou, Couëron, Indre, La Chapelle-sur-Erdre, La Montagne, Le Pellerin, Les Sorinières, Mauves-sur-Loire, Nantes, Orvault, Rezé, Saint-Aignan-Grandlieu, Saint-Herblain, Saint-Jean-de-Boiseau, Saint-Léger-les-Vignes, Saint-Sébastien-sur-Loire, Sainte-Luce-sur-Loire, Sautron, Thouaré-sur-Loire, Vertou.
+Votre commune n’est pas dans la liste ? Retrouvez son SPANC dans la liste des SPANC par commune en Loire-Atlantique .
+Intercommunalités voisines
+Si votre commune dépend d’une intercommunalité limitrophe, son SPANC applique ses propres tarifs et règles : consultez sa fiche.
+SPANC Erdre et Gesvres
+SPANC Grand Lieu Communauté
+SPANC Pornic Agglo Pays de Retz
+Recevoir un devis d’un professionnel de votre secteur
+Gratuit et sans engagement
+Loire-Atlantique et Vendée · 2 étapes, moins d’une minute
 Questions fréquentes
+Quel est le SPANC de Nantes et de Saint-Herblain ?
+C’est le SPANC de Nantes Métropole, joignable au 02 40 95 99 09. Il est compétent pour les 24 communes de la métropole, dont Nantes, Saint-Herblain, Rezé, Orvault et Vertou. Les tarifs de ses contrôles figurent plus haut sur cette page.
 Qui contacter pour le SPANC de Nantes Métropole ?
-Le SPANC de Nantes Métropole est joignable au 02 40 95 99 09 ou par email à spanc@nantesmetropole.fr. Le courrier s'adresse à Nantes Métropole, 2 cours du Champ de Mars, 44923 Nantes Cedex 9.
+Le SPANC de Nantes Métropole est joignable au 02 40 95 99 09 ou par email à spanc@nantesmetropole.fr. Le courrier s’adresse à Nantes Métropole, 2 cours du Champ de Mars, 44923 Nantes Cedex 9.
 Combien coûte le SPANC à Nantes Métropole ?
-Le catalogue des tarifs 2026 prévoit une redevance SPANC de 22,86 € HT (25,145 € TTC) par semestre, qui finance le contrôle des installations neuves et existantes. Aucun tarif unitaire par type de contrôle n'y figure.
+Le catalogue des tarifs 2026 prévoit une redevance SPANC de 22,86 € HT (25,15 € TTC) par semestre, qui finance le contrôle des installations neuves et existantes. Aucun tarif unitaire par type de contrôle n’y figure.
 Existe-t-il une aide pour mettre aux normes son installation ?
-Oui, Nantes Métropole accorde une aide pouvant atteindre 65 % du montant de l'investissement, sous conditions, lorsque l'installation est jugée « non acceptable » par le SPANC. Les travaux éligibles sont plafonnés à 8 000 € HT.
-Limites de cette fiche. Tarifs unitaires des contrôles (conception, exécution, vente, contre-visite) non trouvés : le catalogue 2026 ne liste qu'une redevance semestrielle (22,86 € HT / 25,145 € TTC). Pénalités / majorations non trouvées. Le PDF des tarifs 2026 n'est pas lisible par robot (lu via navigateur) : faire vérifier la page 2 et le sommaire. Si vous constatez une erreur, écrivez-moi .
+Oui, Nantes Métropole accorde une aide pouvant atteindre 65 % du montant de l’investissement, sous conditions, lorsque l’installation est jugée « non acceptable » par le SPANC. Les travaux éligibles sont plafonnés à 8 000 € HT selon la page officielle de la métropole (mise à jour en avril 2025 ; l’ANIL indique 10 500 € HT, à vérifier auprès du service).
+Limites de cette fiche. Tarifs unitaires de la conception, de l’exécution et de la contre-visite non trouvés. Montant TTC du contrôle de vente non précisé. Pénalités / majorations non trouvées. Le détail du PDF des tarifs 2026 est à confirmer sur le site de Nantes Métropole. Si vous constatez une erreur, écrivez-moi .
+Une information manque ? Le message à envoyer au SPANC
+Copiez ce texte dans un email, ou lisez-le au téléphone :
+Bonjour, je suis propriétaire d’une maison équipée d’un assainissement individuel à [votre commune]. Pouvez-vous m’indiquer le tarif de chaque contrôle (projet, travaux, contrôle périodique, vente, contre-visite), la fréquence du contrôle périodique et les aides éventuelles pour une mise aux normes ? Pouvez-vous aussi m’envoyer le règlement de service en vigueur ? Merci par avance.
+Le SPANC est un service public : il doit vous communiquer ses tarifs et son règlement.
 À lire aussi
 L’assainissement individuel en Loire-Atlantique
 Tous les SPANC de Loire-Atlantique, les tarifs relevés, les aides et les pénalités, intercommunalité par intercommunalité.
 Vidangeurs agréés en Loire-Atlantique
 La liste préfectorale des entreprises agréées pour vidanger une fosse, avec le numéro d’agrément et la commune.
 Le contrôle du SPANC : déroulé, tarifs et délais
-Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
+Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
 Vendre ou acheter une maison : ce que la loi impose
 Rapport SPANC de moins de 3 ans, travaux dans l’année, rôle du notaire, négociation.
-AB
+RA
 Repères Assainissement — Ce guide est rédigé à partir des textes officiels (Code de la santé publique, arrêtés de 2009 et de 2012, fiches service-public, documents des SPANC et des préfectures) et des prix publiés, en citant chaque source. Ce site n’est pas un installateur. Pour votre cas précis, le SPANC de votre commune reste l’interlocuteur officiel. La méthode .
+Et maintenant ?
+Estimez votre budget avec le calculateur (filière, étude de sol, contrôles)
+Pour une vidange, choisissez un vidangeur agréé par la préfecture
+Ces liens restent sur ce guide : aucun professionnel ne paie pour être cité.
 Sources consultées
-Nantes Métropole — Faire valider et contrôler son installation d'assainissement individuel (page officielle)
+Nantes Métropole — Rapport annuel eau 2025, publié par la Ville de Saint-Herblain (PDF)
+Nantes Métropole — Faire valider et contrôler son installation d’assainissement individuel (page officielle)
 Nantes Métropole — Rapport annuel eau et assainissement (RPQS 2024)
 SISPEA — Fiche du service SPANC Nantes Métropole (2024)
 Nantes Métropole — Tarifs eau et assainissement 2026 (catalogue PDF)
 Nantes Métropole — Les aides pour mettre aux normes votre assainissement individuel (page officielle)
 Nantes Métropole — Dépliant assainissement non collectif (2020)
-ANIL — Loire-Atlantique, aide à l'assainissement (fiche aides locales)
+ANIL — Loire-Atlantique, aide à l’assainissement (fiche aides locales)
+Sommaire Contacter le SPANC
+Tarifs des contrôles
+Fréquence des contrôles
+Aides aux travaux
+Faire valider et contrôler vos travaux
+Chiffres locaux
+Communes concernées
+Intercommunalités voisines
+
 
 ## SPANC CARENE Saint-Nazaire Agglo : tarifs, contact
 URL : https://reperes-assainissement.fr/spanc/carene-saint-nazaire
@@ -1018,11 +1052,10 @@ Clisson Sèvre et Maine Agglo — Tarifs des services ANC (page officielle)
 ## SPANC Erdre et Gesvres : tarifs, contact, aides
 URL : https://reperes-assainissement.fr/spanc/erdre-et-gesvres
 
-Accueil › Loire-Atlantique › Erdre et Gesvres Le SPANC d’Erdre et Gesvres
-Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Erdre et Gesvres (Loire-Atlantique).
-Par Repères Assainissement Mis à jour le 21/10/2026 Lecture : 6 min
-En bref
-Contrôle en cas de vente : 310 € (contrôle avant vente, FAQ).
+Accueil › Loire-Atlantique › Erdre et Gesvres Assainissement individuel : le SPANC d’Erdre et Gesvres (Treillières, Nort-sur-Erdre…)
+Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Erdre et Gesvres (Loire-Atlantique). Ce SPANC couvre notamment Treillières, Nort-sur-Erdre et Sucé-sur-Erdre. Fosse septique, fosse toutes eaux ou micro-station : toute installation non raccordée au tout-à-l’égout relève de ce service. Pour vider une fosse septique, voir les vidangeurs agréés en Loire-Atlantique .
+Par Repères Assainissement Mis à jour le 23/12/2026 Lecture : 6 min
+En bref Contrôle en cas de vente : 310 € (depuis le 1er mars 2026).
 Contrôle périodique : tous les 8 ans (délibération du 12/12/2012).
 Une aide locale aux travaux existe : voir les conditions ci-dessous.
 Sommaire
@@ -1033,65 +1066,91 @@ Aides aux travaux
 Pénalités en cas de non-conformité
 Chiffres locaux
 Communes concernées
+Intercommunalités voisines
 Erdre et Gesvres fait partie des intercommunalités de Loire-Atlantique qui gèrent leur propre service public d’assainissement non collectif. Cette fiche rassemble ce que la collectivité publie : coordonnées, tarifs, fréquence des contrôles, aides et pénalités. Chaque information renvoie à sa source en bas de page.
 Contacter le SPANC
 Le SPANC est le service public qui contrôle les installations d’assainissement individuel. Sur Erdre et Gesvres, c’est lui qui valide un projet, vérifie les travaux, contrôle les installations existantes et délivre le rapport exigé pour une vente.
 Coordonnées publiées par la collectivité. Vérifiez les horaires avant de vous déplacer.
-Service Service Public d'Assainissement Non Collectif (SPANC) de la Communauté de Communes d'Erdre & Gesvres
+Service Service Public d’Assainissement Non Collectif (SPANC) de la Communauté de Communes d’Erdre & Gesvres
 Mode de gestion Régie à autonomie financière (contrôles périodiques réalisés en régie depuis 2014)
 Téléphone 02 28 02 01 05
 E-mail spanc@cceg.fr
-Adresse 1 rue Marie Curie, Parc d'activités de la Grand'Haie, 44119 Grandchamp-des-Fontaines
+Adresse 1 rue Marie Curie, Parc d’activités de la Grand’Haie, 44119 Grandchamp-des-Fontaines
 Page officielle cceg.fr
-À savoir Le matin, de 9h à 12h45
+À savoir Le matin, de 9 h à 12 h 45
 Tarifs des contrôles
-Tarifs (HT ou TTC non précisé par la collectivité), tels que publiés par la collectivité.
-Contrôle de conception 96 € (examen préalable de conception, imprimé applicable au 01/05/2022)
-Contrôle de réalisation (bonne exécution) 166 € (vérification de bonne exécution, imprimé 2022)
-Contrôle périodique de bon fonctionnement —
-Contrôle en cas de vente 310 € (contrôle avant vente, FAQ)
-Contre-visite 175 € pour lever une non-conformité (FAQ) ; 166 € (imprimé 2022)
-Flyer non daté : bon fonctionnement 117 €, conception 74 €, bonne exécution 128 €, contre-visite 128 €, diagnostic vente 210 €
-Trois sources (FAQ, imprimé 2022, flyer non daté) donnent des montants différents ; la grille en vigueur 2025-2026 n'a pas été trouvée (page « Les redevances » inaccessible).
+Tarifs au 1er mars 2026, installations jusqu’à 20 EH (HT ou TTC non précisé par la collectivité), tels que publiés par la collectivité.
+Contrôle de conception 105 € (examen préalable de conception et d’implantation)
+Contrôle de réalisation (bonne exécution) 175 € (vérification de bonne exécution)
+Contrôle périodique de bon fonctionnement 26 €/an, ou 208 € au moment du contrôle
+Contrôle en cas de vente 310 € (depuis le 1er mars 2026)
+Contre-visite 175 €
+Montants publiés sur la page officielle « Les redevances d’assainissement non collectif », applicables à compter du 1er mars 2026.
 Pour comparer avec les autres territoires, voir les SPANC de Loire-Atlantique et le déroulé d’un contrôle .
 Fréquence des contrôles
 Tous les 8 ans (délibération du 12/12/2012). La loi fixe un maximum de 10 ans entre deux contrôles (article L2224-8 du CGCT) ; chaque SPANC choisit une fréquence inférieure ou égale dans son règlement.
 Aides aux travaux
-Forfait CCEG de 3 000 € pour un propriétaire occupant (ou bailleur conventionné) sous les plafonds ANAH « ménages modestes », pour une installation « non acceptable » ou « non conforme », filières extensives ou traditionnelles, demande à déposer avant travaux (dossier en vigueur depuis le 01/07/2017, plafonds 2018). Le flyer mentionne une aide « jusqu'à 50 % » avec le Département de Loire-Atlantique pour des travaux de 3 000 à 10 000 € TTC.
-Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
+Forfait CCEG de 3 000 € pour un propriétaire occupant (ou bailleur conventionné) sous les plafonds ANAH « ménages modestes », pour une installation « non acceptable » ou « non conforme », filières extensives ou traditionnelles, demande à déposer avant travaux (dossier en vigueur depuis le 01/07/2017, plafonds 2018). Un ancien flyer mentionnait une aide « jusqu’à 50 % » avec le Département de Loire-Atlantique : le Département n’aide plus l’assainissement individuel, ce cumul n’est plus d’actualité.
+Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
 Pénalités en cas de non-conformité
-Conseil communautaire du 05/11/2025 : le montant des pénalités est de 400 % du montant des contrôles, et le délai d'application est ramené de 4 ans à 1 an.
+Conseil communautaire du 05/11/2025 : le montant des pénalités est de 400 % du montant des contrôles, et le délai d’application est ramené de 4 ans à 1 an.
 Chiffres locaux
-Plus de 10 000 installations à contrôler (flyer) ; environ 10 384 installations et 25 648 habitants au 31/12/2018
-Communes concernées
+Plus de 10 000 installations à contrôler (flyer) ; environ 10 384 installations et 25 648 habitants au 31/12/2018
+Assainissement individuel : les communes concernées
 12 communes dépendent de ce SPANC : Casson, Fay-de-Bretagne, Grandchamp-des-Fontaines, Héric, Les Touches, Nort-sur-Erdre, Notre-Dame-des-Landes, Petit-Mars, Saint-Mars-du-Désert, Sucé-sur-Erdre, Treillières, Vigneux-de-Bretagne.
+Votre commune n’est pas dans la liste ? Retrouvez son SPANC dans la liste des SPANC par commune en Loire-Atlantique .
+Intercommunalités voisines
+Si votre commune dépend d’une intercommunalité limitrophe, son SPANC applique ses propres tarifs et règles : consultez sa fiche.
+SPANC Nantes Métropole
+SPANC Pays de Blain Communauté
+SPANC Pays d’Ancenis (COMPA)
+Recevoir un devis d’un professionnel de votre secteur
+Gratuit et sans engagement
+Loire-Atlantique et Vendée · 2 étapes, moins d’une minute
 Questions fréquentes
 Combien coûte le contrôle avant vente à Erdre et Gesvres ?
-La FAQ du SPANC indique 310 € pour le contrôle avant vente et 175 € pour une contre-visite destinée à lever une non-conformité. L'année et la mention HT/TTC ne sont pas précisées.
-Qui contacter pour le SPANC d'Erdre et Gesvres ?
-Le SPANC est joignable le matin, de 9h à 12h45, au 02 28 02 01 05, ou par email à spanc@cceg.fr. Il est installé 1 rue Marie Curie, Parc d'activités de la Grand'Haie, à Grandchamp-des-Fontaines.
+310 € depuis le 1er mars 2026, selon la page officielle des redevances du SPANC. Une contre-visite pour lever une non-conformité coûte 175 €. HT ou TTC n’est pas précisé.
+Qui contacter pour le SPANC d’Erdre et Gesvres ?
+Le SPANC est joignable le matin, de 9 h à 12 h 45, au 02 28 02 01 05, ou par email à spanc@cceg.fr. Il est installé 1 rue Marie Curie, Parc d’activités de la Grand’Haie, à Grandchamp-des-Fontaines.
 Existe-t-il une aide aux travaux ?
-La CCEG propose un forfait de 3 000 € aux propriétaires occupants (ou bailleurs conventionnés) sous les plafonds ANAH « ménages modestes », pour une installation non acceptable ou non conforme, à demander avant les travaux. Le flyer mentionne aussi une aide allant jusqu'à 50 % avec le Département.
-Limites de cette fiche. Grille tarifaire en vigueur non trouvée : la page « Les redevances » est inaccessible et trois sources (flyer, imprimé 2022, FAQ) donnent des montants différents et non datés. Tarifs 2025-2026 du contrôle périodique, de la conception et de la bonne exécution non trouvés. Montant des pénalités : 400 % de contrôles dont le tarif n'est pas chiffré. Aides : forfait de 3 000 € (dossier 2017) à rapprocher de la mention « jusqu'à 50 % » du flyer. Si vous constatez une erreur, écrivez-moi .
+La CCEG propose un forfait de 3 000 € aux propriétaires occupants (ou bailleurs conventionnés) sous les plafonds ANAH « ménages modestes », pour une installation non acceptable ou non conforme, à demander avant les travaux. Un ancien flyer citait une aide du Département, qui n’aide plus l’assainissement individuel aujourd’hui.
+Limites de cette fiche. HT ou TTC non précisé par la collectivité. Montant des pénalités : 400 % de contrôles dont le tarif n’est pas chiffré. Aides : forfait de 3 000 € (dossier 2017) à rapprocher de la mention « jusqu’à 50 % » du flyer. Si vous constatez une erreur, écrivez-moi .
+Une information manque ? Le message à envoyer au SPANC
+Copiez ce texte dans un email, ou lisez-le au téléphone :
+Bonjour, je suis propriétaire d’une maison équipée d’un assainissement individuel à [votre commune]. Pouvez-vous m’indiquer le tarif de chaque contrôle (projet, travaux, contrôle périodique, vente, contre-visite), la fréquence du contrôle périodique et les aides éventuelles pour une mise aux normes ? Pouvez-vous aussi m’envoyer le règlement de service en vigueur ? Merci par avance.
+Le SPANC est un service public : il doit vous communiquer ses tarifs et son règlement.
 À lire aussi
 L’assainissement individuel en Loire-Atlantique
 Tous les SPANC de Loire-Atlantique, les tarifs relevés, les aides et les pénalités, intercommunalité par intercommunalité.
 Vidangeurs agréés en Loire-Atlantique
 La liste préfectorale des entreprises agréées pour vidanger une fosse, avec le numéro d’agrément et la commune.
 Le contrôle du SPANC : déroulé, tarifs et délais
-Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
+Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
 Vendre ou acheter une maison : ce que la loi impose
 Rapport SPANC de moins de 3 ans, travaux dans l’année, rôle du notaire, négociation.
-AB
+RA
 Repères Assainissement — Ce guide est rédigé à partir des textes officiels (Code de la santé publique, arrêtés de 2009 et de 2012, fiches service-public, documents des SPANC et des préfectures) et des prix publiés, en citant chaque source. Ce site n’est pas un installateur. Pour votre cas précis, le SPANC de votre commune reste l’interlocuteur officiel. La méthode .
+Et maintenant ?
+Estimez votre budget avec le calculateur (filière, étude de sol, contrôles)
+Pour une vidange, choisissez un vidangeur agréé par la préfecture
+Ces liens restent sur ce guide : aucun professionnel ne paie pour être cité.
 Sources consultées
+CCEG — Les redevances d’assainissement non collectif (page officielle, tarifs au 1er mars 2026)
 CCEG — SPANC, les réponses à vos questions les plus fréquentes (FAQ officielle)
 CCEG — Rapport sur le prix et la qualité du SPANC (RPQS 2018)
 CCEG — Imprimé 1A du SPANC (2022)
 CCEG — Flyer contrôle SPANC (non daté)
-CCEG — Les redevances d'assainissement non collectif (page inaccessible lors de la recherche)
 CCEG — Dossier complet de subventions ANC (2017)
 CCEG — Compte rendu synthétique du conseil communautaire du 05/11/2025
+Sommaire Contacter le SPANC
+Tarifs des contrôles
+Fréquence des contrôles
+Aides aux travaux
+Pénalités en cas de non-conformité
+Chiffres locaux
+Communes concernées
+Intercommunalités voisines
+
 
 ## SPANC Pays d'Ancenis (COMPA) : tarifs, contact, aides
 URL : https://reperes-assainissement.fr/spanc/pays-d-ancenis
@@ -1835,11 +1894,10 @@ CC de Nozay — Formulaire de demande de subvention ANC (2025)
 ## SPANC Redon Agglomération (44) : tarifs, contact
 URL : https://reperes-assainissement.fr/spanc/redon-agglomeration
 
-Accueil › Loire-Atlantique › Redon Agglomération (communes du 44) Le SPANC de Redon Agglomération (communes du 44)
-Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Redon Agglomération (communes du 44) (Loire-Atlantique).
-Par Repères Assainissement Mis à jour le 21/10/2026 Lecture : 5 min
-En bref
-Contrôle en cas de vente : 220 € HT (< 20 EH) / 400 € HT (> 20 EH) (HT, 2023).
+Accueil › Loire-Atlantique › Redon Agglomération (communes du 44) Assainissement individuel : le SPANC de Redon Agglomération (communes du 44)
+Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Redon Agglomération (communes de Loire-Atlantique). Ce SPANC couvre notamment Plessé, Guémené-Penfao et Saint-Nicolas-de-Redon. Fosse septique, fosse toutes eaux ou micro-station : toute installation non raccordée au tout-à-l’égout relève de ce service. Pour vider une fosse septique, voir les vidangeurs agréés en Loire-Atlantique .
+Par Repères Assainissement Mis à jour le 23/12/2026 Lecture : 5 min
+En bref Contrôle en cas de vente : 200 € HT, soit 220 € TTC (moins de 20 EH, 2026).
 Contrôle périodique : 8 ans maximum entre deux contrôles pour les communes de Loire-Atlantique et du Morbihan (4 ans pour les micro-stations) ; la page ANC indique « tous les 4 à 8 ans en fonction du type de filière ».
 Une aide locale aux travaux existe : voir les conditions ci-dessous.
 Sommaire
@@ -1850,73 +1908,101 @@ Aides aux travaux
 Pénalités en cas de non-conformité
 Chiffres locaux
 Communes concernées
+Intercommunalités voisines
 Redon Agglomération (communes du 44) fait partie des intercommunalités de Loire-Atlantique qui gèrent leur propre service public d’assainissement non collectif. Cette fiche rassemble ce que la collectivité publie : coordonnées, tarifs, fréquence des contrôles, aides et pénalités. Chaque information renvoie à sa source en bas de page.
 Contacter le SPANC
 Le SPANC est le service public qui contrôle les installations d’assainissement individuel. Sur Redon Agglomération (communes du 44), c’est lui qui valide un projet, vérifie les travaux, contrôle les installations existantes et délivre le rapport exigé pour une vente.
 Coordonnées publiées par la collectivité. Vérifiez les horaires avant de vous déplacer.
 Service SPANC REDON Agglomération (service Eau/Assainissement)
-Mode de gestion Régie à autonomie financière pour le territoire « 44-56-Ville de Redon » (toutes les communes de Loire-Atlantique) ; DSP Saur (jusqu'au 31/12/2027) pour les communes d'Ille-et-Vilaine de l'ex-SPANC du Pays de Redon Brétillien
+Mode de gestion Régie à autonomie financière pour le territoire « 44-56-Ville de Redon » (toutes les communes de Loire-Atlantique) ; DSP Saur (jusqu’au 31/12/2027) pour les communes d’Ille-et-Vilaine de l’ex-SPANC du Pays de Redon Brétillien
 Téléphone 02 99 70 34 34
 E-mail eau.assainissement@redon-agglomeration.bzh
 Adresse 3 rue Charles Sillard, 35600 Redon
 Page officielle redon-agglomeration.bzh
-À savoir Lundi–vendredi 9h–12h
+À savoir Lundi–vendredi 9 h–12 h
 Tarifs des contrôles
-Tarifs 2023 en € HT, tels que publiés par la collectivité.
+Contrôle de vente : tarif 2026. Autres contrôles : tarifs 2023 en € HT, tels que publiés par la collectivité.
 Contrôle de conception 120 € HT (< 20 EH) / 240 € HT (> 20 EH)
 Contrôle de réalisation (bonne exécution) 130 € HT (< 20 EH) / 260 € HT (> 20 EH) (contrôle de réalisation)
 Contrôle périodique de bon fonctionnement 168 € HT (< 20 EH) / 336 € HT (> 20 EH) (contrôle de bon fonctionnement)
-Contrôle en cas de vente 220 € HT (< 20 EH) / 400 € HT (> 20 EH)
+Contrôle en cas de vente 200 € HT / 220 € TTC (moins de 20 EH, tarif 2026)
 Contre-visite —
-Tarifs de la régie 2023 relevés dans le RPQS ANC 2022 ; tarifs 2025/2026 non trouvés.
+Contrôle de vente : délibération CC_2025_129 du 22 septembre 2025, applicable au 1er janvier 2026. Autres contrôles : tarifs 2023 de la régie, relevés dans le RPQS ANC 2022 ; la même délibération fixe les montants 2026.
 Pour comparer avec les autres territoires, voir les SPANC de Loire-Atlantique et le déroulé d’un contrôle .
 Fréquence des contrôles
 8 ans maximum entre deux contrôles pour les communes de Loire-Atlantique et du Morbihan (4 ans pour les micro-stations) ; la page ANC indique « tous les 4 à 8 ans en fonction du type de filière ». La loi fixe un maximum de 10 ans entre deux contrôles (article L2224-8 du CGCT) ; chaque SPANC choisit une fréquence inférieure ou égale dans son règlement.
 Aides aux travaux
-Aide de 20 % du montant des travaux pour les propriétaires occupants (résidence principale) aux revenus très modestes, pour une installation contrôlée non conforme (règlement a_2025_101). Plafond non trouvé.
-Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
+Aide de 20 % du montant des travaux pour les propriétaires occupants (résidence principale) aux revenus très modestes, pour une installation contrôlée non conforme (règlement a_2025_101). Plafond non trouvé.
+Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
 Pénalités en cas de non-conformité
-Pénalités votées par délibération n° 2022-69 du bureau exécutif du 05/12/2022 pour les ventes non conformes n'ayant pas fait l'objet d'une réhabilitation dans le délai imparti ; montant non trouvé.
+Pénalités votées par délibération n° 2022-69 du bureau exécutif du 05/12/2022 pour les ventes non conformes n’ayant pas fait l’objet d’une réhabilitation dans le délai imparti ; montant non trouvé.
 Chiffres locaux
-12 608 installations pour la régie « 44-56-Ville de Redon » (2022) ; 18 352 pour l'ensemble de l'agglomération
-51,33 % de conformité globale en 2022
-Communes concernées
+12 608 installations pour la régie « 44-56-Ville de Redon » (2022) ; 18 352 pour l’ensemble de l’agglomération
+51,33 % de conformité globale en 2022
+Assainissement individuel : les communes concernées
 8 communes dépendent de ce SPANC : Communes de Loire-Atlantique uniquement, toutes gérées en régie Avessac, Conquereuil, Fégréac, Guémené-Penfao, Massérac, Pierric, Plessé, Saint-Nicolas-de-Redon.
+Votre commune n’est pas dans la liste ? Retrouvez son SPANC dans la liste des SPANC par commune en Loire-Atlantique .
+Intercommunalités voisines
+Si votre commune dépend d’une intercommunalité limitrophe, son SPANC applique ses propres tarifs et règles : consultez sa fiche.
+SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois
+SPANC Châteaubriant-Derval
+SPANC Pays de Blain Communauté
+Recevoir un devis d’un professionnel de votre secteur
+Gratuit et sans engagement
+Loire-Atlantique et Vendée · 2 étapes, moins d’une minute
 Questions fréquentes
 Combien coûte le contrôle de vente à Redon Agglomération ?
-Pour les communes de Loire-Atlantique gérées en régie, le contrôle en cas de vente était facturé 220 € HT (installation de moins de 20 EH) ou 400 € HT (plus de 20 EH) en 2023. Les tarifs 2025 et 2026 n'ont pas été trouvés.
+En 2026, le contrôle en cas de vente coûte 200 € HT, soit 220 € TTC, pour une installation de moins de 20 EH (délibération du 22 septembre 2025).
 Qui contacter pour le SPANC ?
-Le service Eau/Assainissement de Redon Agglomération répond au 02 99 70 34 34 du lundi au vendredi de 9h à 12h, et par email à eau.assainissement@redon-agglomeration.bzh. Il est situé 3 rue Charles Sillard, 35600 Redon.
-Tous les combien l'installation est-elle contrôlée ?
+Le service Eau/Assainissement de Redon Agglomération répond au 02 99 70 34 34 du lundi au vendredi de 9 h à 12 h, et par email à eau.assainissement@redon-agglomeration.bzh. Il est situé 3 rue Charles Sillard, 35600 Redon.
+Tous les combien l’installation est-elle contrôlée ?
 Pour les communes de Loire-Atlantique et du Morbihan, la périodicité entre deux contrôles est de 8 ans maximum, ramenée à 4 ans pour les micro-stations.
-Limites de cette fiche. Tarifs postérieurs à 2023 non trouvés. Tarif de la contre-visite non trouvé. Plafond de l'aide de 20 % non trouvé. Montant des pénalités non trouvé. Si vous constatez une erreur, écrivez-moi .
+Limites de cette fiche. Tarifs 2026 repris ici pour le contrôle de vente seulement. Tarif de la contre-visite non trouvé. Plafond de l’aide de 20 % non trouvé. Montant des pénalités non trouvé. Si vous constatez une erreur, écrivez-moi .
+Une information manque ? Le message à envoyer au SPANC
+Copiez ce texte dans un email, ou lisez-le au téléphone :
+Bonjour, je suis propriétaire d’une maison équipée d’un assainissement individuel à [votre commune]. Pouvez-vous m’indiquer le tarif de chaque contrôle (projet, travaux, contrôle périodique, vente, contre-visite), la fréquence du contrôle périodique et les aides éventuelles pour une mise aux normes ? Pouvez-vous aussi m’envoyer le règlement de service en vigueur ? Merci par avance.
+Le SPANC est un service public : il doit vous communiquer ses tarifs et son règlement.
 À lire aussi
 L’assainissement individuel en Loire-Atlantique
 Tous les SPANC de Loire-Atlantique, les tarifs relevés, les aides et les pénalités, intercommunalité par intercommunalité.
 Vidangeurs agréés en Loire-Atlantique
 La liste préfectorale des entreprises agréées pour vidanger une fosse, avec le numéro d’agrément et la commune.
 Le contrôle du SPANC : déroulé, tarifs et délais
-Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
+Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
 Vendre ou acheter une maison : ce que la loi impose
 Rapport SPANC de moins de 3 ans, travaux dans l’année, rôle du notaire, négociation.
-AB
+RA
 Repères Assainissement — Ce guide est rédigé à partir des textes officiels (Code de la santé publique, arrêtés de 2009 et de 2012, fiches service-public, documents des SPANC et des préfectures) et des prix publiés, en citant chaque source. Ce site n’est pas un installateur. Pour votre cas précis, le SPANC de votre commune reste l’interlocuteur officiel. La méthode .
+Et maintenant ?
+Estimez votre budget avec le calculateur (filière, étude de sol, contrôles)
+Pour une vidange, choisissez un vidangeur agréé par la préfecture
+Ces liens restent sur ce guide : aucun professionnel ne paie pour être cité.
 Sources consultées
+Redon Agglomération — Délibération du 22/09/2025, tarifs de l’assainissement non collectif au 1er janvier 2026 (PDF)
 Redon Agglomération — Assainissement individuel (page officielle)
 SISPEA — Rapport sur le prix et la qualité du service ANC de Redon Agglomération (RPQS 2022)
 Redon Agglomération — FAQ assainissement individuel (page officielle)
 SISPEA — Fiche du service SPANC Redon Agglomération en régie (2021)
 Redon Agglomération — Aide financière pour la remise en conformité des installations (page officielle)
+Sommaire Contacter le SPANC
+Tarifs des contrôles
+Fréquence des contrôles
+Aides aux travaux
+Pénalités en cas de non-conformité
+Chiffres locaux
+Communes concernées
+Intercommunalités voisines
+
 
 ## SPANC La Roche-sur-Yon Agglomération : tarifs et contact
 URL : https://reperes-assainissement.fr/spanc/la-roche-sur-yon-agglomeration
 
-Accueil › Vendée › La Roche-sur-Yon Agglomération Le SPANC de La Roche-sur-Yon Agglomération
-Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur La Roche-sur-Yon Agglomération (Vendée).
-Par Repères Assainissement Mis à jour le 21/10/2026 Lecture : 5 min
-En bref
-Contrôle périodique : tous les 8 ans (installations conformes ou défauts d'entretien/usure) ; tous les 4 ans (absence d'installation ou non-conformité avec danger avéré). Le contrôle de vente doit dater de moins de 3 ans..
-Une aide locale aux travaux existe : voir les conditions ci-dessous.
+Accueil › Vendée › La Roche-sur-Yon Agglomération Assainissement individuel : le SPANC de La Roche-sur-Yon Agglomération
+Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur La Roche-sur-Yon Agglomération (Vendée). Ce SPANC couvre notamment La Roche-sur-Yon, Aubigny-Les Clouzeaux et La Ferrière. Fosse septique, fosse toutes eaux ou micro-station : toute installation non raccordée au tout-à-l’égout relève de ce service. Pour vider une fosse septique, voir les vidangeurs agréés en Vendée .
+Par Repères Assainissement Mis à jour le 23/12/2026 Lecture : 5 min
+En bref Contrôle en cas de vente : 129 € (délibération du 14 novembre 2024).
+Contrôle périodique : tous les 8 ans (installations conformes ou défauts d’entretien/usure) ; tous les 4 ans (absence d’installation ou non-conformité avec danger avéré). Pour une vente, le rapport doit dater de moins de 3 ans.
+Aucune aide locale aux travaux trouvée dans les documents publiés.
 Téléphone du service : 02 51 05 55 48.
 Sommaire
 Contacter le SPANC
@@ -1926,58 +2012,87 @@ Aides aux travaux
 Pénalités en cas de non-conformité
 Chiffres locaux
 Communes concernées
+Intercommunalités voisines
 La Roche-sur-Yon Agglomération fait partie des intercommunalités de Vendée qui gèrent leur propre service public d’assainissement non collectif. Cette fiche rassemble ce que la collectivité publie : coordonnées, tarifs, fréquence des contrôles, aides et pénalités. Chaque information renvoie à sa source en bas de page.
 Contacter le SPANC
 Le SPANC est le service public qui contrôle les installations d’assainissement individuel. Sur La Roche-sur-Yon Agglomération, c’est lui qui valide un projet, vérifie les travaux, contrôle les installations existantes et délivre le rapport exigé pour une vente.
 Coordonnées publiées par la collectivité. Vérifiez les horaires avant de vous déplacer.
-Service Service Public d'Assainissement Non Collectif (SPANC) de La Roche-sur-Yon Agglomération
+Service Service Public d’Assainissement Non Collectif (SPANC) de La Roche-sur-Yon Agglomération
 Mode de gestion Régie
 Téléphone 02 51 05 55 48
 Adresse 54 rue René Goscinny, 85000 La Roche-sur-Yon
 Page officielle larochesuryon.fr
-À savoir Numéro du service Eau, assainissement, déchets de l'Agglomération, indiqué par les communes membres. Service créé le 01/01/2006.
+À savoir Numéro du service Eau, assainissement, déchets de l’Agglomération, indiqué par les communes membres. Service créé le 01/01/2006.
 Tarifs des contrôles
-Tarifs non publiés en ligne : le règlement renvoie aux délibérations du conseil communautaire, sans montants ; aucun PDF tarifaire public identifié. Demandez la grille en vigueur au service (coordonnées ci-dessus) ; les montants sont fixés chaque année par délibération.
+Contrôle en cas de vente : 129 € , tarif fixé par la délibération du 14 novembre 2024 et repris dans le rapport annuel de l’Agglomération. HT ou TTC : non précisé.
+Pour les autres contrôles, demandez la grille en vigueur au service (coordonnées ci-dessus) ; les montants sont fixés par délibération.
 Repères : voir les tarifs relevés en Vendée .
 Fréquence des contrôles
-Tous les 8 ans (installations conformes ou défauts d'entretien/usure) ; tous les 4 ans (absence d'installation ou non-conformité avec danger avéré). Le contrôle de vente doit dater de moins de 3 ans. La loi fixe un maximum de 10 ans entre deux contrôles (article L2224-8 du CGCT) ; chaque SPANC choisit une fréquence inférieure ou égale dans son règlement.
+Tous les 8 ans (installations conformes ou défauts d’entretien/usure) ; tous les 4 ans (absence d’installation ou non-conformité avec danger avéré). Le contrôle de vente doit dater de moins de 3 ans. La loi fixe un maximum de 10 ans entre deux contrôles (article L2224-8 du CGCT) ; chaque SPANC choisit une fréquence inférieure ou égale dans son règlement.
 Aides aux travaux
-Aucune aide locale identifiée. Seul l'éco-prêt à taux zéro (éco-PTZ) est mentionné par l'Agglomération pour les travaux d'assainissement.
-Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
+Aucune aide locale identifiée. Seul l’éco-prêt à taux zéro (éco-PTZ) est mentionné par l’Agglomération pour les travaux d’assainissement.
+Restent les dispositifs nationaux : éco-PTZ et TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
 Pénalités en cas de non-conformité
-Pénalité égale à la redevance de contrôle, avec majoration jusqu'à 100 % fixée par délibération, en cas d'absence d'installation, de mauvais entretien ou d'obstacle au contrôle. Majoration de 25 % en cas de retard de paiement (règlement en vigueur depuis le 12/02/2013, modifié le 04/11/2014).
+Pénalité égale à la redevance de contrôle, avec majoration jusqu’à 100 % fixée par délibération, en cas d’absence d’installation, de mauvais entretien ou d’obstacle au contrôle. Majoration de 25 % en cas de retard de paiement (règlement en vigueur depuis le 12/02/2013, modifié le 04/11/2014).
 Chiffres locaux
-Plus de 5 300 dispositifs recensés en 2022
-Communes concernées
-13 communes dépendent de ce SPANC : Aubigny-Les Clouzeaux, Dompierre-sur-Yon, Fougeré, La Chaize-le-Vicomte, La Ferrière, La Roche-sur-Yon, Landeronde, Le Tablier, Mouilleron-le-Captif, Nesmy, Rives de l'Yon, Thorigny, Venansault.
+Plus de 5 300 dispositifs recensés en 2022
+Assainissement individuel : les communes concernées
+13 communes dépendent de ce SPANC : Aubigny-Les Clouzeaux, Dompierre-sur-Yon, Fougeré, La Chaize-le-Vicomte, La Ferrière, La Roche-sur-Yon, Landeronde, Le Tablier, Mouilleron-le-Captif, Nesmy, Rives de l’Yon, Thorigny, Venansault.
+Votre commune n’est pas dans la liste ? Retrouvez son SPANC dans la liste des SPANC par commune en Vendée .
+Intercommunalités voisines
+Si votre commune dépend d’une intercommunalité limitrophe, son SPANC applique ses propres tarifs et règles : consultez sa fiche.
+SPANC Vie et Boulogne
+SPANC Vendée Grand Littoral
+SPANC Sud Vendée Littoral
+Recevoir un devis d’un professionnel de votre secteur
+Gratuit et sans engagement
+Loire-Atlantique et Vendée · 2 étapes, moins d’une minute
 Questions fréquentes
 Tous les combien a lieu le contrôle périodique ?
-Le contrôle a lieu tous les 8 ans pour les installations conformes ou présentant des défauts d'entretien ou d'usure, et tous les 4 ans en cas d'absence d'installation ou de non-conformité avec danger avéré. En cas de vente, le rapport de contrôle doit dater de moins de 3 ans.
+Le contrôle a lieu tous les 8 ans pour les installations conformes ou présentant des défauts d’entretien ou d’usure, et tous les 4 ans en cas d’absence d’installation ou de non-conformité avec danger avéré. En cas de vente, le rapport de contrôle doit dater de moins de 3 ans.
 Qui contacter pour le SPANC de La Roche-sur-Yon Agglomération ?
-Le service Eau, assainissement et déchets de l'Agglomération est joignable au 02 51 05 55 48. Le SPANC est situé 54 rue René Goscinny à La Roche-sur-Yon.
+Le service Eau, assainissement et déchets de l’Agglomération est joignable au 02 51 05 55 48. Le SPANC est situé 54 rue René Goscinny à La Roche-sur-Yon.
 Quelles sont les pénalités en cas de non-conformité ?
-Le règlement prévoit une pénalité égale à la redevance de contrôle, majorée jusqu'à 100 %, en cas d'absence d'installation, de mauvais entretien ou d'obstacle au contrôle. Un retard de paiement entraîne une majoration de 25 %.
-Limites de cette fiche. Grille tarifaire SPANC non trouvée : aucune délibération tarifaire ANC publiée en texte lisible ; le RPQS 2024 est bloqué par robots.txt pour l'outil. Email du SPANC non trouvé. Aides locales non trouvées (seul l'éco-PTZ est mentionné). Le numéro de téléphone est celui du service Eau, assainissement, déchets de l'Agglomération, relayé par les communes membres. Si vous constatez une erreur, écrivez-moi .
+Le règlement prévoit une pénalité égale à la redevance de contrôle, majorée jusqu’à 100 %, en cas d’absence d’installation, de mauvais entretien ou d’obstacle au contrôle. Un retard de paiement entraîne une majoration de 25 %.
+Limites de cette fiche. Tarifs de la conception, de l’exécution et du contrôle périodique non relevés. Email du SPANC non trouvé. Aides locales non trouvées (seul l’éco-PTZ est mentionné). Le numéro de téléphone est celui du service Eau, assainissement, déchets de l’Agglomération, relayé par les communes membres. Si vous constatez une erreur, écrivez-moi .
+Une information manque ? Le message à envoyer au SPANC
+Copiez ce texte dans un email, ou lisez-le au téléphone :
+Bonjour, je suis propriétaire d’une maison équipée d’un assainissement individuel à [votre commune]. Pouvez-vous m’indiquer le tarif de chaque contrôle (projet, travaux, contrôle périodique, vente, contre-visite), la fréquence du contrôle périodique et les aides éventuelles pour une mise aux normes ? Pouvez-vous aussi m’envoyer le règlement de service en vigueur ? Merci par avance.
+Le SPANC est un service public : il doit vous communiquer ses tarifs et son règlement.
 À lire aussi
 L’assainissement individuel en Vendée
 Tous les SPANC de Vendée, les tarifs relevés, les aides et les pénalités, intercommunalité par intercommunalité.
 Vidangeurs agréés en Vendée
 La liste préfectorale des entreprises agréées pour vidanger une fosse, avec le numéro d’agrément et la commune.
 Le contrôle du SPANC : déroulé, tarifs et délais
-Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
+Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
 Vendre ou acheter une maison : ce que la loi impose
 Rapport SPANC de moins de 3 ans, travaux dans l’année, rôle du notaire, négociation.
-AB
+RA
 Repères Assainissement — Ce guide est rédigé à partir des textes officiels (Code de la santé publique, arrêtés de 2009 et de 2012, fiches service-public, documents des SPANC et des préfectures) et des prix publiés, en citant chaque source. Ce site n’est pas un installateur. Pour votre cas précis, le SPANC de votre commune reste l’interlocuteur officiel. La méthode .
+Et maintenant ?
+Estimez votre budget avec le calculateur (filière, étude de sol, contrôles)
+Pour une vidange, choisissez un vidangeur agréé par la préfecture
+Ces liens restent sur ce guide : aucun professionnel ne paie pour être cité.
 Sources consultées
-La Roche-sur-Yon Agglomération — Règlement du service d'assainissement non collectif (PDF)
+La Roche-sur-Yon Agglomération — Rapport annuel assainissement, exercice 2025 (PDF)
+La Roche-sur-Yon Agglomération — Règlement du service d’assainissement non collectif (PDF)
 SISPEA — Fiche du service SPANC de La Roche-sur-Yon Agglomération (2024)
-Rives de l'Yon — Page assainissement
+Rives de l’Yon — Page assainissement
 Aubigny-Les Clouzeaux — Page eau et assainissement
 La Roche-sur-Yon Agglomération — Eaux pluviales et assainissement (page officielle)
-La Roche-sur-Yon Agglomération — Annuaire du service public d'assainissement
-La Roche-sur-Yon Agglomération — Fiche éco-PTZ travaux d'assainissement (PDF)
-La Roche-sur-Yon Agglomération — Rapport annuel sur le prix et la qualité du service d'assainissement (exercice 2024, PDF)
+La Roche-sur-Yon Agglomération — Annuaire du service public d’assainissement
+La Roche-sur-Yon Agglomération — Fiche éco-PTZ travaux d’assainissement (PDF)
+La Roche-sur-Yon Agglomération — Rapport annuel sur le prix et la qualité du service d’assainissement (exercice 2024, PDF)
+Sommaire Contacter le SPANC
+Tarifs des contrôles
+Fréquence des contrôles
+Aides aux travaux
+Pénalités en cas de non-conformité
+Chiffres locaux
+Communes concernées
+Intercommunalités voisines
+
 
 ## SPANC Les Sables d'Olonne Agglo : tarifs, contact
 URL : https://reperes-assainissement.fr/spanc/les-sables-d-olonne-agglomeration
@@ -2053,11 +2168,10 @@ Les Sables d'Olonne Agglomération — Recueil des délibérations de novembre 2
 ## SPANC Terres de Montaigu : tarifs, contact, aides
 URL : https://reperes-assainissement.fr/spanc/terres-de-montaigu
 
-Accueil › Vendée › Terres de Montaigu Le SPANC de Terres de Montaigu
-Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Terres de Montaigu (Vendée).
-Par Repères Assainissement Mis à jour le 21/10/2026 Lecture : 5 min
-En bref
-Contrôle en cas de vente : 169 € TTC (installations de moins de 20 EH) (TTC, 2023).
+Accueil › Vendée › Terres de Montaigu Assainissement individuel : le SPANC de Terres de Montaigu (Montaigu-Vendée, Cugand-la-Bernardière…)
+Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Terres de Montaigu (Vendée). Ce SPANC couvre notamment Montaigu-Vendée, Cugand-la-Bernardière et Rocheservière. Fosse septique, fosse toutes eaux ou micro-station : toute installation non raccordée au tout-à-l’égout relève de ce service. Pour vider une fosse septique, voir les vidangeurs agréés en Vendée .
+Par Repères Assainissement Mis à jour le 23/12/2026 Lecture : 5 min
+En bref Contrôle en cas de vente : 176 € TTC jusqu’à 20 EH, 263 € au-delà (2026).
 Contrôle périodique : tous les 10 ans (délibération du 18/12/2017, applicable au 01/01/2018).
 Aucune aide locale aux travaux trouvée dans les documents publiés.
 Sommaire
@@ -2067,62 +2181,90 @@ Fréquence des contrôles
 Aides aux travaux
 Pénalités en cas de non-conformité
 Communes concernées
+Intercommunalités voisines
 Terres de Montaigu fait partie des intercommunalités de Vendée qui gèrent leur propre service public d’assainissement non collectif. Cette fiche rassemble ce que la collectivité publie : coordonnées, tarifs, fréquence des contrôles, aides et pénalités. Chaque information renvoie à sa source en bas de page.
 Contacter le SPANC
 Le SPANC est le service public qui contrôle les installations d’assainissement individuel. Sur Terres de Montaigu, c’est lui qui valide un projet, vérifie les travaux, contrôle les installations existantes et délivre le rapport exigé pour une vente.
 Coordonnées publiées par la collectivité. Vérifiez les horaires avant de vous déplacer.
-Service Service Public d'Assainissement Non Collectif (SPANC) – service assainissement de Terres de Montaigu
+Service Service Public d’Assainissement Non Collectif (SPANC) – service assainissement de Terres de Montaigu
 Mode de gestion Non précisé dans le règlement ; les contrôles de vente sont réalisés exclusivement par un représentant du service assainissement de Terres de Montaigu ; vidanges confiées à un prestataire non nommé
 Téléphone 02 51 46 45 45
 E-mail assainissement@terresdemontaigu.fr
 Adresse 1 rue Henri-Joyau, 85603 Montaigu-Vendée
 Page officielle terresdemontaigu.fr
-À savoir Le règlement de 2022 indique l'adresse de l'Hôtel de l'Intercommunalité, 35 avenue Villebois Mareuil, 85600 Montaigu. La page officielle ANC (terresdemontaigu.fr/vivre/environnement-assainissement/assainissement-non-collectif/) n'était pas accessible lors de la recherche.
+À savoir Le règlement de 2022 indique l’adresse de l’Hôtel de l’Intercommunalité, 35 avenue Villebois Mareuil, 85600 Montaigu. La page officielle ANC (terresdemontaigu.fr/vivre/environnement-assainissement/assainissement-non-collectif/) n’était pas accessible lors de la recherche.
 Tarifs des contrôles
-Tarifs 2023 en € TTC, tels que publiés par la collectivité.
+Tarifs 2026 en € TTC, tels que publiés par la collectivité.
 Contrôle de conception —
-Contrôle de réalisation (bonne exécution) —
+Contrôle de réalisation (bonne exécution) 82 € TTC (contrôle après travaux, jusqu’à 20 EH) ; 164 € TTC (plus de 20 EH)
 Contrôle périodique de bon fonctionnement —
-Contrôle en cas de vente 169 € TTC (installations de moins de 20 EH)
-Contre-visite —
-Seul le tarif du contrôle de vente est publié (délibération du 12/12/2022, grille 2023). Les grilles 2023, 2024 et 2025 ont été adoptées mais les montants ne figurent pas dans les procès-verbaux en ligne.
+Contrôle en cas de vente 176 € TTC (jusqu’à 20 EH) ; 263 € TTC (plus de 20 EH)
+Contre-visite 71 € TTC (jusqu’à 20 EH) ; 164 € TTC (plus de 20 EH)
+Tarifs 2026 publiés sur la page officielle de demande de contrôle. Les montants de la conception et du contrôle périodique n’y figurent pas.
 Pour comparer avec les autres territoires, voir les SPANC de Vendée et le déroulé d’un contrôle .
 Fréquence des contrôles
 Tous les 10 ans (délibération du 18/12/2017, applicable au 01/01/2018). La loi fixe un maximum de 10 ans entre deux contrôles (article L2224-8 du CGCT) ; chaque SPANC choisit une fréquence inférieure ou égale dans son règlement.
 Aides aux travaux
-Aucune aide locale propre à Terres de Montaigu n’a été trouvée dans les documents publiés. Restent les dispositifs nationaux : éco-PTZ, TVA à 10 % et aides de l’Anah selon vos revenus.
+Aucune aide locale propre à Terres de Montaigu n’a été trouvée dans les documents publiés. Restent les dispositifs nationaux : éco-PTZ et TVA à 10 % . L’Anah n’intervient que pour les ménages très modestes, en complément d’une aide d’une collectivité.
 Pénalités en cas de non-conformité
-Redevance majorée jusqu'à 400 % en cas d'obstacle au contrôle ou de non-réalisation des travaux après une vente. Une pénalité annuelle au titre de l'article L1331-8 est prévue, sans que son montant de base soit précisé.
-Communes concernées
-9 communes (découpage intercommunal officiel, Insee) : Cugand-la-Bernardière, La Boissière-de-Montaigu, La Bruffière, L’Herbergement, Montaigu-Vendée, Montréverd, Rocheservière, Saint-Philbert-de-Bouaine, Treize-Septiers.
+Redevance majorée jusqu’à 400 % en cas d’obstacle au contrôle ou de non-réalisation des travaux après une vente. Une pénalité annuelle au titre de l’article L1331-8 est prévue, sans que son montant de base soit précisé.
+Assainissement individuel : les communes concernées
+9 communes dépendent de ce SPANC d’après le découpage intercommunal officiel (Insee, via geo.api.gouv.fr, octobre 2026) : Cugand-la-Bernardière, La Boissière-de-Montaigu, La Bruffière, L’Herbergement, Montaigu-Vendée, Montréverd, Rocheservière, Saint-Philbert-de-Bouaine, Treize-Septiers. La collectivité ne publie pas cette liste sur sa page SPANC : en cas de doute, appelez le service.
+Votre commune n’est pas dans la liste ? Retrouvez son SPANC dans la liste des SPANC par commune en Vendée .
+Intercommunalités voisines
+Si votre commune dépend d’une intercommunalité limitrophe, son SPANC applique ses propres tarifs et règles : consultez sa fiche.
+SPANC Clisson Sèvre et Maine Agglo
+SPANC Pays de Saint-Fulgent-Les Essarts
+SPANC Sud Retz Atlantique
+Recevoir un devis d’un professionnel de votre secteur
+Gratuit et sans engagement
+Loire-Atlantique et Vendée · 2 étapes, moins d’une minute
 Questions fréquentes
 Combien coûte le contrôle en cas de vente ?
-Le contrôle de vente d'une installation de moins de 20 équivalents-habitants est facturé 169 € TTC (grille 2023, délibération du 12/12/2022). Les autres tarifs ne sont pas publiés en ligne.
+Le contrôle de vente d’une installation de moins de 20 équivalents-habitants est facturé 176 € TTC en 2026, et 263 € au-delà de 20 équivalents-habitants. Une contre-visite coûte 71 €.
 Tous les combien a lieu le contrôle périodique ?
 Le contrôle périodique a lieu tous les 10 ans, conformément à la délibération du 18/12/2017 applicable depuis le 01/01/2018.
 Qui contacter pour une demande de contrôle ?
 Le service assainissement de Terres de Montaigu est joignable au 02 51 46 45 45 ou par courriel à assainissement@terresdemontaigu.fr. Une démarche en ligne permet de demander un contrôle.
-Limites de cette fiche. Tous les tarifs sauf la vente (169 € TTC, grille 2023) sont non trouvés : grilles 2024, 2025 et 2026 adoptées mais non publiées en ligne. Liste des communes reprise du découpage intercommunal officiel (Insee), faute de liste sur la page SPANC. Nombre d'installations non trouvé. Aides locales non trouvées. Mode de gestion non précisé dans le règlement. Page officielle ANC non accessible lors de la recherche. Si vous constatez une erreur, écrivez-moi .
+Limites de cette fiche. Tarifs de la conception et du contrôle périodique non trouvés. Liste des communes reprise du découpage intercommunal officiel (Insee), faute de liste sur la page SPANC. Nombre d’installations non trouvé. Aides locales non trouvées. Mode de gestion non précisé dans le règlement. Page officielle ANC non accessible lors de la recherche. Si vous constatez une erreur, écrivez-moi .
+Une information manque ? Le message à envoyer au SPANC
+Copiez ce texte dans un email, ou lisez-le au téléphone :
+Bonjour, je suis propriétaire d’une maison équipée d’un assainissement individuel à [votre commune]. Pouvez-vous m’indiquer le tarif de chaque contrôle (projet, travaux, contrôle périodique, vente, contre-visite), la fréquence du contrôle périodique et les aides éventuelles pour une mise aux normes ? Pouvez-vous aussi m’envoyer le règlement de service en vigueur ? Merci par avance.
+Le SPANC est un service public : il doit vous communiquer ses tarifs et son règlement.
 À lire aussi
 L’assainissement individuel en Vendée
 Tous les SPANC de Vendée, les tarifs relevés, les aides et les pénalités, intercommunalité par intercommunalité.
 Vidangeurs agréés en Vendée
 La liste préfectorale des entreprises agréées pour vidanger une fosse, avec le numéro d’agrément et la commune.
 Le contrôle du SPANC : déroulé, tarifs et délais
-Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
+Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
 Vendre ou acheter une maison : ce que la loi impose
 Rapport SPANC de moins de 3 ans, travaux dans l’année, rôle du notaire, négociation.
-AB
+RA
 Repères Assainissement — Ce guide est rédigé à partir des textes officiels (Code de la santé publique, arrêtés de 2009 et de 2012, fiches service-public, documents des SPANC et des préfectures) et des prix publiés, en citant chaque source. Ce site n’est pas un installateur. Pour votre cas précis, le SPANC de votre commune reste l’interlocuteur officiel. La méthode .
+Et maintenant ?
+Estimez votre budget avec le calculateur (filière, étude de sol, contrôles)
+Pour une vidange, choisissez un vidangeur agréé par la préfecture
+Ces liens restent sur ce guide : aucun professionnel ne paie pour être cité.
 Sources consultées
-Terres de Montaigu — Règlement du service d'assainissement non collectif (2022, PDF)
+Terres de Montaigu — Demander un contrôle d’assainissement (page officielle, tarifs 2026)
+API Découpage administratif (geo.api.gouv.fr) — communes et intercommunalités, données Insee (consultée le 30/10/2026)
+Terres de Montaigu — Règlement du service d’assainissement non collectif (2022, PDF)
 Terres de Montaigu — Conditions du contrôle ANC en cas de vente immobilière
 Terres de Montaigu — Assainissement non collectif (page officielle)
 Terres de Montaigu — Démarche : demander un contrôle assainissement
-Terres de Montaigu — Liste des délibérations du conseil d'agglomération du 12/12/2022 (PDF)
-Terres de Montaigu — Procès-verbal du conseil d'agglomération de décembre 2023 (PDF)
-Terres de Montaigu — Procès-verbal du bureau d'agglomération du 28/11/2024 (PDF)
+Terres de Montaigu — Liste des délibérations du conseil d’agglomération du 12/12/2022 (PDF)
+Terres de Montaigu — Procès-verbal du conseil d’agglomération de décembre 2023 (PDF)
+Terres de Montaigu — Procès-verbal du bureau d’agglomération du 28/11/2024 (PDF)
 Terres de Montaigu — FAQ assainissement
+Sommaire Contacter le SPANC
+Tarifs des contrôles
+Fréquence des contrôles
+Aides aux travaux
+Pénalités en cas de non-conformité
+Communes concernées
+Intercommunalités voisines
+
 
 ## SPANC Challans-Gois Communauté : tarifs, contact, aides
 URL : https://reperes-assainissement.fr/spanc/challans-gois
@@ -2903,11 +3045,10 @@ ANIL — Aide de la CC du Pays de Chantonnay à l'assainissement non collectif
 ## SPANC Vie et Boulogne : tarifs, contact, aides
 URL : https://reperes-assainissement.fr/spanc/vie-et-boulogne
 
-Accueil › Vendée › Vie et Boulogne Le SPANC de Vie et Boulogne
-Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Vie et Boulogne (Vendée).
-Par Repères Assainissement Mis à jour le 21/10/2026 Lecture : 6 min
-En bref
-Contrôle en cas de vente : 135 € ; 250 € au-delà de 20 EH (2024).
+Accueil › Vendée › Vie et Boulogne Assainissement individuel : le SPANC de Vie et Boulogne (Aizenay, Le Poiré-sur-Vie…)
+Contact, tarifs des contrôles, fréquence, aides et pénalités de l’assainissement individuel sur Vie et Boulogne (Vendée). Ce SPANC couvre notamment Aizenay, Le Poiré-sur-Vie et Bellevigny. Fosse septique, fosse toutes eaux ou micro-station : toute installation non raccordée au tout-à-l’égout relève de ce service. Pour vider une fosse septique, voir les vidangeurs agréés en Vendée .
+Par Repères Assainissement Mis à jour le 23/12/2026 Lecture : 6 min
+En bref Contrôle en cas de vente : 160 € depuis le 1er janvier 2026, réalisé par la Saur.
 Contrôle périodique : tous les 8 ans (installations conformes), tous les 4 ans (non conformes).
 Une aide locale aux travaux existe : voir les conditions ci-dessous.
 Sommaire
@@ -2918,6 +3059,7 @@ Aides aux travaux
 Pénalités en cas de non-conformité
 Chiffres locaux
 Communes concernées
+Intercommunalités voisines
 Vie et Boulogne fait partie des intercommunalités de Vendée qui gèrent leur propre service public d’assainissement non collectif. Cette fiche rassemble ce que la collectivité publie : coordonnées, tarifs, fréquence des contrôles, aides et pénalités. Chaque information renvoie à sa source en bas de page.
 Contacter le SPANC
 Le SPANC est le service public qui contrôle les installations d’assainissement individuel. Sur Vie et Boulogne, c’est lui qui valide un projet, vérifie les travaux, contrôle les installations existantes et délivre le rapport exigé pour une vente.
@@ -2929,53 +3071,80 @@ Adresse 24 rue des Landes, ZA de la Gendronnière, 85170 Le Poiré-sur-Vie
 Page officielle vie-et-boulogne.fr
 À savoir Standard : 02 51 31 60 09. Contact par formulaire en ligne.
 Tarifs des contrôles
-Tarifs 2024 (HT ou TTC non précisé par la collectivité), tels que publiés par la collectivité.
+Contrôle de vente : tarif 2026. Autres contrôles : tarifs 2024 (HT ou TTC non précisé par la collectivité), tels que publiés par la collectivité.
 Contrôle de conception 75 €
 Contrôle de réalisation (bonne exécution) 125 € (bonne exécution) ; 230 € au-delà de 20 EH
 Contrôle périodique de bon fonctionnement 100 € (bon fonctionnement) ; 230 € au-delà de 20 EH
-Contrôle en cas de vente 135 € ; 250 € au-delà de 20 EH
+Contrôle en cas de vente 160 € (2026, contrôle fait par la Saur)
 Contre-visite 75 €
-Grille 2026 (au 01/01/2026) : libellés et montants listés en blocs séparés dans le PDF ; libellés dans l'ordre : bonne réalisation ; bonne réalisation > 20 EH ; vente ; vente > 20 EH ; conception ; conception > 20 EH ; périodique ; diagnostic (1er contrôle) ; périodique > 20 EH ; frais de relance (refus de contrôle) ; contre-visite ; déplacement sans contrôle (2e absence) — montants listés : 255 € ; 160 € ; 275 € ; 85 € ; 85 € ; 130 € ; 145 € ; 255 € ; 30 € ; 95 € ; 85 € ; 145 € (association non confirmée)
-Vidanges programmées 2026 : 260 € (jusqu'à 2 m³), 278 € (2 à 3 m³), 330 € (3 à 4 m³), 380 € (4 à 5 m³), 135 € par m³ supplémentaire
-Grille au 01/01/2024 issue du RPQS 2024, budget non assujetti à la TVA, HT/TTC non précisé ; la mise en page du PDF rend l'association libellé/montant à vérifier. La grille 2026 n'a pas pu être associée de façon fiable.
+Grille 2026 (au 01/01/2026) : libellés et montants listés en blocs séparés dans le PDF ; libellés dans l’ordre : bonne réalisation ; bonne réalisation > 20 EH ; vente ; vente > 20 EH ; conception ; conception > 20 EH ; périodique ; diagnostic (1er contrôle) ; périodique > 20 EH ; frais de relance (refus de contrôle) ; contre-visite ; déplacement sans contrôle (2e absence) — montants listés : 255 € ; 160 € ; 275 € ; 85 € ; 85 € ; 130 € ; 145 € ; 255 € ; 30 € ; 95 € ; 85 € ; 145 € (association non confirmée)
+Vidanges programmées 2026 : 260 € (jusqu’à 2 m³), 278 € (2 à 3 m³), 330 € (3 à 4 m³), 380 € (4 à 5 m³), 135 € par m³ supplémentaire
+Grille au 01/01/2024 issue du RPQS 2024, budget non assujetti à la TVA, HT/TTC non précisé ; la mise en page du PDF rend l’association libellé/montant à vérifier. La grille 2026 n’a pas pu être associée de façon fiable.
 Pour comparer avec les autres territoires, voir les SPANC de Vendée et le déroulé d’un contrôle .
 Fréquence des contrôles
 Tous les 8 ans (installations conformes), tous les 4 ans (non conformes). La loi fixe un maximum de 10 ans entre deux contrôles (article L2224-8 du CGCT) ; chaque SPANC choisit une fréquence inférieure ou égale dans son règlement.
 Aides aux travaux
-Des aides existent pour les foyers très modestes à modestes et pour le périmètre de protection rapproché du captage d'Apremont ; les montants ne sont pas publiés. L'éco-PTZ de 10 000 € est également mentionné.
-Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
+Des aides existent pour les foyers très modestes à modestes et pour le périmètre de protection rapproché du captage d’Apremont ; les montants ne sont pas publiés. L’éco-PTZ de 10 000 € est également mentionné.
+Ces aides locales se cumulent en général avec l’ éco-PTZ et la TVA à 10 % . Les conditions changent d’une année à l’autre : confirmez-les auprès du service avant de signer un devis.
 Pénalités en cas de non-conformité
-Au titre de l'article L1331-8, majoration des redevances de 100 % à la première constatation, 200 % à la deuxième, 300 % à la troisième et 400 % ensuite, en cas de refus de contrôle ou d'absence de mise en conformité après 4 ans (1 an après une vente).
+Au titre de l’article L1331-8, majoration des redevances de 100 % à la première constatation, 200 % à la deuxième, 300 % à la troisième et 400 % ensuite, en cas de refus de contrôle ou d’absence de mise en conformité après 4 ans (1 an après une vente).
 Chiffres locaux
-5 247 installations en 2024 (4 911 en 2020), soit 28 % des foyers et environ 13 117 habitants
-Conformité de 96 % aux contrôles de bonne exécution et de 47 % aux contrôles de vente en 2024
-Communes concernées
-15 communes dépendent de ce SPANC : Aizenay, Apremont, Beaufou, Bellevigny, Falleron, La Chapelle-Palluau, Grand'Landes, La Genétouze, Le Poiré-sur-Vie, Les Lucs-sur-Boulogne, Maché, Palluau, Saint-Denis-la-Chevasse, Saint-Étienne-du-Bois, Saint-Paul-Mont-Penit.
+5 247 installations en 2024 (4 911 en 2020), soit 28 % des foyers et environ 13 117 habitants
+Conformité de 96 % aux contrôles de bonne exécution et de 47 % aux contrôles de vente en 2024
+Assainissement individuel : les communes concernées
+15 communes dépendent de ce SPANC : Aizenay, Apremont, Beaufou, Bellevigny, Falleron, La Chapelle-Palluau, Grand’Landes, La Genétouze, Le Poiré-sur-Vie, Les Lucs-sur-Boulogne, Maché, Palluau, Saint-Denis-la-Chevasse, Saint-Étienne-du-Bois, Saint-Paul-Mont-Penit.
+Votre commune n’est pas dans la liste ? Retrouvez son SPANC dans la liste des SPANC par commune en Vendée .
+Intercommunalités voisines
+Si votre commune dépend d’une intercommunalité limitrophe, son SPANC applique ses propres tarifs et règles : consultez sa fiche.
+SPANC La Roche-sur-Yon Agglomération
+SPANC Sud Retz Atlantique
+SPANC Challans-Gois Communauté
+Recevoir un devis d’un professionnel de votre secteur
+Gratuit et sans engagement
+Loire-Atlantique et Vendée · 2 étapes, moins d’une minute
 Questions fréquentes
 Combien coûte le contrôle en cas de vente ?
-Selon la grille au 01/01/2024, le contrôle de vente coûte 135 € (250 € au-delà de 20 EH). La grille 2026 est publiée mais son format ne permet pas d'associer les montants aux libellés de façon fiable.
+160 €. Depuis le 1er janvier 2026, les contrôles de vente sont réalisés par la Saur et facturés 160 € au propriétaire, selon la page officielle de Vie et Boulogne.
 Tous les combien a lieu le contrôle périodique ?
 Tous les 8 ans pour les installations conformes et tous les 4 ans pour les installations non conformes. Depuis le 01/01/2026, les contrôles sont réalisés par SAUR pour le compte de la Communauté de communes.
 Quelles sont les pénalités en cas de refus de contrôle ?
-Les redevances sont majorées de 100 % à la première constatation, 200 % à la deuxième, 300 % à la troisième et 400 % ensuite, en cas de refus de contrôle ou d'absence de mise en conformité après 4 ans (1 an après une vente).
+Les redevances sont majorées de 100 % à la première constatation, 200 % à la deuxième, 300 % à la troisième et 400 % ensuite, en cas de refus de contrôle ou d’absence de mise en conformité après 4 ans (1 an après une vente).
 Limites de cette fiche. Association libellé/montant de la grille 2026 non confirmée (PDF mal structuré) ; à vérifier sur la grille officielle. Association libellé/montant de la grille 2024 (RPQS) également à vérifier en raison de la mise en page du PDF. Montants des aides locales non publiés. Adresse électronique non trouvée (formulaire de contact). HT/TTC non précisé (budget non assujetti à la TVA). Si vous constatez une erreur, écrivez-moi .
+Une information manque ? Le message à envoyer au SPANC
+Copiez ce texte dans un email, ou lisez-le au téléphone :
+Bonjour, je suis propriétaire d’une maison équipée d’un assainissement individuel à [votre commune]. Pouvez-vous m’indiquer le tarif de chaque contrôle (projet, travaux, contrôle périodique, vente, contre-visite), la fréquence du contrôle périodique et les aides éventuelles pour une mise aux normes ? Pouvez-vous aussi m’envoyer le règlement de service en vigueur ? Merci par avance.
+Le SPANC est un service public : il doit vous communiquer ses tarifs et son règlement.
 À lire aussi
 L’assainissement individuel en Vendée
 Tous les SPANC de Vendée, les tarifs relevés, les aides et les pénalités, intercommunalité par intercommunalité.
 Vidangeurs agréés en Vendée
 La liste préfectorale des entreprises agréées pour vidanger une fosse, avec le numéro d’agrément et la commune.
 Le contrôle du SPANC : déroulé, tarifs et délais
-Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
+Les trois contrôles, leur fréquence, les délais de travaux et la pénalité majorable à 400 %.
 Vendre ou acheter une maison : ce que la loi impose
 Rapport SPANC de moins de 3 ans, travaux dans l’année, rôle du notaire, négociation.
-AB
+RA
 Repères Assainissement — Ce guide est rédigé à partir des textes officiels (Code de la santé publique, arrêtés de 2009 et de 2012, fiches service-public, documents des SPANC et des préfectures) et des prix publiés, en citant chaque source. Ce site n’est pas un installateur. Pour votre cas précis, le SPANC de votre commune reste l’interlocuteur officiel. La méthode .
+Et maintenant ?
+Estimez votre budget avec le calculateur (filière, étude de sol, contrôles)
+Pour une vidange, choisissez un vidangeur agréé par la préfecture
+Ces liens restent sur ce guide : aucun professionnel ne paie pour être cité.
 Sources consultées
+Vie et Boulogne — Demander un contrôle de vente (page officielle, tarif 2026)
 Vie et Boulogne — Assainissement non collectif (page officielle)
 Vie et Boulogne — Rapport annuel du SPANC 2024, annexe à la délibération 2025D105 (PDF)
 Vie et Boulogne — Formulaire de contact
 Vie et Boulogne — Tarifs du SPANC 2026 (PDF)
 Vie et Boulogne — Règlement du SPANC (PDF)
+Sommaire Contacter le SPANC
+Tarifs des contrôles
+Fréquence des contrôles
+Aides aux travaux
+Pénalités en cas de non-conformité
+Chiffres locaux
+Communes concernées
+Intercommunalités voisines
+
 
 ## SPANC Pays de Saint-Gilles-Croix-de-Vie : tarifs et contact
 URL : https://reperes-assainissement.fr/spanc/pays-de-saint-gilles-croix-de-vie
@@ -3601,19 +3770,19 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Aigrefeuille-sur-Maine : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Ancenis-Saint-Géréon : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Assérac : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
-- Avessac : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € HT
-- Basse-Goulaine : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Avessac : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € TTC
+- Basse-Goulaine : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Batz-sur-Mer : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
 - Besné : SPANC CARENE – Saint-Nazaire Agglomération, tél. 02 40 17 83 00, contrôle à la vente 100,04 € HT
 - Blain : SPANC Pays de Blain Communauté, tél. 02 40 87 36 35, contrôle à la vente 200 €
-- Bouaye : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Bouaye : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Bouée : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
-- Bouguenais : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Bouguenais : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Boussay : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Bouvron : SPANC Pays de Blain Communauté, tél. 02 40 87 36 35, contrôle à la vente 200 €
-- Brains : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Brains : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Campbon : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
-- Carquefou : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Carquefou : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Casson : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
 - Château-Thébaud : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Châteaubriant : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
@@ -3621,11 +3790,11 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Chauvé : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
 - Cheix-en-Retz : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
 - Clisson : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
-- Conquereuil : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € HT
+- Conquereuil : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € TTC
 - Corcoué-sur-Logne : SPANC Sud Retz Atlantique, tél. 02 40 02 32 62, contrôle à la vente 220 €
 - Cordemais : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
 - Corsept : SPANC Sud Estuaire, tél. 02 40 27 03 00, contrôle à la vente 194 €
-- Couëron : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Couëron : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Couffé : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Crossac : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
 - Derval : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
@@ -3634,7 +3803,7 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Drefféac : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
 - Erbray : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Fay-de-Bretagne : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
-- Fégréac : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € HT
+- Fégréac : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € TTC
 - Fercé : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Frossay : SPANC Sud Estuaire, tél. 02 40 27 03 00, contrôle à la vente 194 €
 - Geneston : SPANC Grand Lieu Communauté, tél. 02 51 78 47 82, contrôle à la vente 260 €
@@ -3642,13 +3811,13 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Gorges : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Grand-Auverné : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Grandchamp-des-Fontaines : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
-- Guémené-Penfao : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € HT
+- Guémené-Penfao : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € TTC
 - Guenrouet : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
 - Guérande : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
 - Haute-Goulaine : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Herbignac : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
 - Héric : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
-- Indre : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Indre : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Issé : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Jans : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Joué-sur-Erdre : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
@@ -3660,7 +3829,7 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - La Chapelle-Glain : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - La Chapelle-Heulin : SPANC Sèvre et Loire, tél. 02 51 71 75 71, contrôle à la vente 250 €
 - La Chapelle-Launay : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
-- La Chapelle-sur-Erdre : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- La Chapelle-sur-Erdre : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - La Chevallerais : SPANC Pays de Blain Communauté, tél. 02 40 87 36 35, contrôle à la vente 200 €
 - La Chevrolière : SPANC Grand Lieu Communauté, tél. 02 51 78 47 82, contrôle à la vente 260 €
 - La Grigonnais : SPANC CC de Nozay, tél. 02 40 79 51 51, contrôle à la vente 143,43 € TTC
@@ -3668,7 +3837,7 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - La Limouzinière : SPANC Grand Lieu Communauté, tél. 02 51 78 47 82, contrôle à la vente 260 €
 - La Marne : SPANC Sud Retz Atlantique, tél. 02 40 02 32 62, contrôle à la vente 220 €
 - La Meilleraye-de-Bretagne : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
-- La Montagne : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- La Montagne : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - La Plaine-sur-Mer : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
 - La Planche : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - La Regrippière : SPANC Sèvre et Loire, tél. 02 51 71 75 71, contrôle à la vente 250 €
@@ -3683,13 +3852,13 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Le Landreau : SPANC Sèvre et Loire, tél. 02 51 71 75 71, contrôle à la vente 250 €
 - Le Loroux-Bottereau : SPANC Sèvre et Loire, tél. 02 51 71 75 71, contrôle à la vente 250 €
 - Le Pallet : SPANC Sèvre et Loire, tél. 02 51 71 75 71, contrôle à la vente 250 €
-- Le Pellerin : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Le Pellerin : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Le Pin : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Le Pouliguen : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
 - Le Temple-de-Bretagne : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
 - Legé : SPANC Sud Retz Atlantique, tél. 02 40 02 32 62, contrôle à la vente 220 €
 - Les Moutiers-en-Retz : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
-- Les Sorinières : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Les Sorinières : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Les Touches : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
 - Ligné : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Loireauxence : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
@@ -3699,8 +3868,8 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Maisdon-sur-Sèvre : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Malville : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
 - Marsac-sur-Don : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
-- Massérac : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € HT
-- Mauves-sur-Loire : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Massérac : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € TTC
+- Mauves-sur-Loire : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Mésanger : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Mesquer : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
 - Missillac : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
@@ -3712,21 +3881,21 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Mouais : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Mouzeil : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Mouzillon : SPANC Sèvre et Loire, tél. 02 51 71 75 71, contrôle à la vente 250 €
-- Nantes : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Nantes : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Nort-sur-Erdre : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
 - Notre-Dame-des-Landes : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
 - Noyal-sur-Brutz : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Nozay : SPANC CC de Nozay, tél. 02 40 79 51 51, contrôle à la vente 143,43 € TTC
-- Orvault : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Orvault : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Oudon : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Paimbœuf : SPANC Sud Estuaire, tél. 02 40 27 03 00, contrôle à la vente 194 €
 - Pannecé : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Paulx : SPANC Sud Retz Atlantique, tél. 02 40 02 32 62, contrôle à la vente 220 €
 - Petit-Auverné : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Petit-Mars : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
-- Pierric : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € HT
+- Pierric : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € TTC
 - Piriac-sur-Mer : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
-- Plessé : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € HT
+- Plessé : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € TTC
 - Pont-Saint-Martin : SPANC Grand Lieu Communauté, tél. 02 51 78 47 82, contrôle à la vente 260 €
 - Pontchâteau : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
 - Pornic : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
@@ -3738,13 +3907,13 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Puceul : SPANC CC de Nozay, tél. 02 40 79 51 51, contrôle à la vente 143,43 € TTC
 - Quilly : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
 - Remouillé : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
-- Rezé : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Rezé : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Riaillé : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Rouans : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
 - Rougé : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Ruffigné : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Saffré : SPANC CC de Nozay, tél. 02 40 79 51 51, contrôle à la vente 143,43 € TTC
-- Saint-Aignan-Grandlieu : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Saint-Aignan-Grandlieu : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Saint-André-des-Eaux : SPANC CARENE – Saint-Nazaire Agglomération, tél. 02 40 17 83 00, contrôle à la vente 100,04 € HT
 - Saint-Aubin-des-Châteaux : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Saint-Brevin-les-Pins : SPANC Sud Estuaire, tél. 02 40 27 03 00, contrôle à la vente 194 €
@@ -3753,14 +3922,14 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Saint-Étienne-de-Montluc : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
 - Saint-Fiacre-sur-Maine : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Saint-Gildas-des-Bois : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
-- Saint-Herblain : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Saint-Herblain : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Saint-Hilaire-de-Chaléons : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
 - Saint-Hilaire-de-Clisson : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
-- Saint-Jean-de-Boiseau : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Saint-Jean-de-Boiseau : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Saint-Joachim : SPANC CARENE – Saint-Nazaire Agglomération, tél. 02 40 17 83 00, contrôle à la vente 100,04 € HT
 - Saint-Julien-de-Concelles : SPANC Sèvre et Loire, tél. 02 51 71 75 71, contrôle à la vente 250 €
 - Saint-Julien-de-Vouvantes : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
-- Saint-Léger-les-Vignes : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Saint-Léger-les-Vignes : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Saint-Lumine-de-Clisson : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Saint-Lumine-de-Coutais : SPANC Grand Lieu Communauté, tél. 02 51 78 47 82, contrôle à la vente 260 €
 - Saint-Lyphard : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
@@ -3770,17 +3939,17 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Saint-Michel-Chef-Chef : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
 - Saint-Molf : SPANC Cap Atlantique, tél. 02 28 54 17 20, contrôle à la vente 88,72 € HT / 97,59 € TTC
 - Saint-Nazaire : SPANC CARENE – Saint-Nazaire Agglomération, tél. 02 40 17 83 00, contrôle à la vente 100,04 € HT
-- Saint-Nicolas-de-Redon : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € HT
+- Saint-Nicolas-de-Redon : SPANC Redon Agglomération (communes du 44), tél. 02 99 70 34 34, contrôle à la vente 220 € TTC
 - Saint-Père-en-Retz : SPANC Sud Estuaire, tél. 02 40 27 03 00, contrôle à la vente 194 €
 - Saint-Philbert-de-Grand-Lieu : SPANC Grand Lieu Communauté, tél. 02 51 78 47 82, contrôle à la vente 260 €
-- Saint-Sébastien-sur-Loire : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Saint-Sébastien-sur-Loire : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Saint-Viaud : SPANC Sud Estuaire, tél. 02 40 27 03 00, contrôle à la vente 194 €
 - Saint-Vincent-des-Landes : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Sainte-Anne-sur-Brivet : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
-- Sainte-Luce-sur-Loire : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Sainte-Luce-sur-Loire : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Sainte-Pazanne : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
 - Sainte-Reine-de-Bretagne : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
-- Sautron : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Sautron : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Savenay : SPANC Estuaire et Sillon, tél. 02 28 00 98 34, contrôle à la vente 230 € TTC
 - Sévérac : SPANC Pays de Pontchâteau – Saint-Gildas-des-Bois, tél. 02 40 45 05 30, contrôle à la vente 234 € TTC
 - Sion-les-Mines : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
@@ -3788,7 +3957,7 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Soulvache : SPANC Châteaubriant-Derval, tél. 02 40 07 77 40, contrôle à la vente 130 €
 - Sucé-sur-Erdre : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
 - Teillé : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
-- Thouaré-sur-Loire : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Thouaré-sur-Loire : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Touvois : SPANC Sud Retz Atlantique, tél. 02 40 02 32 62, contrôle à la vente 220 €
 - Trans-sur-Erdre : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Treffieux : SPANC CC de Nozay, tél. 02 40 79 51 51, contrôle à la vente 143,43 € TTC
@@ -3798,7 +3967,7 @@ Les 207 communes de la Loire-Atlantique et leur SPANC : téléphone, prix du con
 - Vallet : SPANC Sèvre et Loire, tél. 02 51 71 75 71, contrôle à la vente 250 €
 - Vallons-de-l’Erdre : SPANC Pays d’Ancenis (COMPA), tél. 02 40 96 31 89, contrôle à la vente 200,00 €
 - Vay : SPANC CC de Nozay, tél. 02 40 79 51 51, contrôle à la vente 143,43 € TTC
-- Vertou : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente voir la fiche
+- Vertou : SPANC Nantes Métropole, tél. 02 40 95 99 09, contrôle à la vente 79,65 € HT
 - Vieillevigne : SPANC Clisson Sèvre et Maine Agglo, tél. 02 40 54 41 42, contrôle à la vente 185 €
 - Vigneux-de-Bretagne : SPANC Erdre et Gesvres, tél. 02 28 02 01 05, contrôle à la vente 310 €
 - Villeneuve-en-Retz : SPANC Pornic Agglo Pays de Retz, tél. 02 51 74 07 16, contrôle à la vente 241 €
@@ -3812,21 +3981,21 @@ URL : https://reperes-assainissement.fr/spanc-par-commune-vendee
 
 Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la vente et fiche détaillée. Tapez votre commune, la réponse s’affiche.
 
-- Aizenay : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Aizenay : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Angles : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Antigny : SPANC Pays de la Châtaigneraie, tél. 02 51 69 61 43, contrôle à la vente voir la fiche
-- Apremont : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
-- Aubigny-Les Clouzeaux : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Apremont : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
+- Aubigny-Les Clouzeaux : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Auchay-sur-Vendée : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Avrillé : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Barbâtre : SPANC Île de Noirmoutier, tél. 02 51 35 89 87, contrôle à la vente 100 €
 - Bazoges-en-Paillers : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
 - Bazoges-en-Pareds : SPANC Pays de la Châtaigneraie, tél. 02 51 69 61 43, contrôle à la vente voir la fiche
-- Beaufou : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Beaufou : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Beaulieu-sous-la-Roche : SPANC Pays des Achards, tél. 02 51 05 94 49, contrôle à la vente 165 €
 - Beaurepaire : SPANC Pays des Herbiers, tél. 02 51 66 82 27, contrôle à la vente voir la fiche
 - Beauvoir-sur-Mer : SPANC Challans-Gois Communauté, tél. 02 51 93 56 73, contrôle à la vente 150 €
-- Bellevigny : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Bellevigny : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Benet : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Bessay : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Bois-de-Céné : SPANC Challans-Gois Communauté, tél. 02 51 93 56 73, contrôle à la vente 150 €
@@ -3851,27 +4020,27 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Coëx : SPANC Pays de Saint-Gilles-Croix-de-Vie, tél. 02 51 55 94 00, contrôle à la vente 154,55 € HT / 170 € TTC
 - Commequiers : SPANC Pays de Saint-Gilles-Croix-de-Vie, tél. 02 51 55 94 00, contrôle à la vente 154,55 € HT / 170 € TTC
 - Corpe : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- Cugand-la-Bernardière : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- Cugand-la-Bernardière : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - Curzon : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Damvix : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Doix lès Fontaines : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
-- Dompierre-sur-Yon : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Dompierre-sur-Yon : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Essarts-en-Bocage : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
-- Falleron : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Falleron : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Faymoreau : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Fontenay-le-Comte : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
-- Fougeré : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Fougeré : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Foussais-Payré : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Froidfond : SPANC Challans-Gois Communauté, tél. 02 51 93 56 73, contrôle à la vente 150 €
 - Givrand : SPANC Pays de Saint-Gilles-Croix-de-Vie, tél. 02 51 55 94 00, contrôle à la vente 154,55 € HT / 170 € TTC
-- Grand’Landes : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Grand’Landes : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Grosbreuil : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Grues : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Jard-sur-Mer : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - L’Aiguillon-la-Presqu’île : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - L’Aiguillon-sur-Vie : SPANC Pays de Saint-Gilles-Croix-de-Vie, tél. 02 51 55 94 00, contrôle à la vente 154,55 € HT / 170 € TTC
 - L’Épine : SPANC Île de Noirmoutier, tél. 02 51 35 89 87, contrôle à la vente 100 €
-- L’Herbergement : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- L’Herbergement : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - L’Hermenault : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - L’Île-d’Elle : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - L’Île-d’Olonne : SPANC Sables d’Olonne Agglomération, tél. 02 51 23 16 00, contrôle à la vente 140 €
@@ -3879,23 +4048,23 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - L’Oie : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
 - L’Orbrie : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - La Barre-de-Monts : SPANC Océan Marais de Monts, tél. 02 51 58 45 88, contrôle à la vente 110 € TTC
-- La Boissière-de-Montaigu : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- La Boissière-de-Montaigu : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - La Boissière-des-Landes : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - La Bretonnière-la-Claye : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- La Bruffière : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- La Bruffière : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - La Caillère-Saint-Hilaire : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - La Chaize-Giraud : SPANC Pays de Saint-Gilles-Croix-de-Vie, tél. 02 51 55 94 00, contrôle à la vente 154,55 € HT / 170 € TTC
-- La Chaize-le-Vicomte : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- La Chaize-le-Vicomte : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - La Chapelle-Hermier : SPANC Pays des Achards, tél. 02 51 05 94 49, contrôle à la vente 165 €
-- La Chapelle-Palluau : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- La Chapelle-Palluau : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - La Chapelle-Thémer : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - La Châtaigneraie : SPANC Pays de la Châtaigneraie, tél. 02 51 69 61 43, contrôle à la vente voir la fiche
 - La Copechagnière : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
 - La Couture : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- La Ferrière : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- La Ferrière : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - La Garnache : SPANC Challans-Gois Communauté, tél. 02 51 93 56 73, contrôle à la vente 150 €
 - La Gaubretière : SPANC Pays de Mortagne, tél. 02 51 63 06 06, contrôle à la vente 130 € TTC
-- La Genétouze : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- La Genétouze : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - La Guérinière : SPANC Île de Noirmoutier, tél. 02 51 35 89 87, contrôle à la vente 100 €
 - La Jaudonnière : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - La Jonchère : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
@@ -3903,11 +4072,11 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - La Merlatière : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
 - La Rabatelière : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
 - La Réorthe : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- La Roche-sur-Yon : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- La Roche-sur-Yon : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - La Taillée : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - La Tranche-sur-Mer : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Lairoux : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- Landeronde : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Landeronde : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Landevieille : SPANC Pays de Saint-Gilles-Croix-de-Vie, tél. 02 51 55 94 00, contrôle à la vente 154,55 € HT / 170 € TTC
 - Le Bernard : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Le Boupère : SPANC Pays de Pouzauges, tél. 02 51 57 14 23, contrôle à la vente 150 € TTC
@@ -3919,14 +4088,14 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Le Langon : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Le Mazeau : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Le Perrier : SPANC Océan Marais de Monts, tél. 02 51 58 45 88, contrôle à la vente 110 € TTC
-- Le Poiré-sur-Vie : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
-- Le Tablier : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Le Poiré-sur-Vie : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
+- Le Tablier : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Les Achards : SPANC Pays des Achards, tél. 02 51 05 94 49, contrôle à la vente 165 €
 - Les Brouzils : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
 - Les Epesses : SPANC Pays des Herbiers, tél. 02 51 66 82 27, contrôle à la vente voir la fiche
 - Les Herbiers : SPANC Pays des Herbiers, tél. 02 51 66 82 27, contrôle à la vente voir la fiche
 - Les Landes-Genusson : SPANC Pays de Mortagne, tél. 02 51 63 06 06, contrôle à la vente 130 € TTC
-- Les Lucs-sur-Boulogne : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Les Lucs-sur-Boulogne : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Les Magnils-Reigniers : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Les Pineaux : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Les Sables-d’Olonne : SPANC Sables d’Olonne Agglomération, tél. 02 51 23 16 00, contrôle à la vente 140 €
@@ -3936,7 +4105,7 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Longèves : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Longeville-sur-Mer : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Luçon : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- Maché : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Maché : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Maillé : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Maillezais : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Mallièvre : SPANC Pays de Mortagne, tél. 02 51 63 06 06, contrôle à la vente 130 € TTC
@@ -3948,25 +4117,25 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Mervent : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Mesnard-la-Barotière : SPANC Pays des Herbiers, tél. 02 51 66 82 27, contrôle à la vente voir la fiche
 - Monsireigne : SPANC Pays de Pouzauges, tél. 02 51 57 14 23, contrôle à la vente 150 € TTC
-- Montaigu-Vendée : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- Montaigu-Vendée : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - Montournais : SPANC Pays de Pouzauges, tél. 02 51 57 14 23, contrôle à la vente 150 € TTC
 - Montreuil : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
-- Montréverd : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- Montréverd : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - Moreilles : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Mortagne-sur-Sèvre : SPANC Pays de Mortagne, tél. 02 51 63 06 06, contrôle à la vente 130 € TTC
 - Mouchamps : SPANC Pays des Herbiers, tél. 02 51 66 82 27, contrôle à la vente voir la fiche
-- Mouilleron-le-Captif : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Mouilleron-le-Captif : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Mouilleron-Saint-Germain : SPANC Pays de la Châtaigneraie, tél. 02 51 69 61 43, contrôle à la vente voir la fiche
 - Moutiers-les-Mauxfaits : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Moutiers-sur-le-Lay : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Mouzeuil-Saint-Martin : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Nalliers : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- Nesmy : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Nesmy : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Nieul-le-Dolent : SPANC Pays des Achards, tél. 02 51 05 94 49, contrôle à la vente 165 €
 - Noirmoutier-en-l’Île : SPANC Île de Noirmoutier, tél. 02 51 35 89 87, contrôle à la vente 100 €
 - Notre-Dame-de-Monts : SPANC Océan Marais de Monts, tél. 02 51 58 45 88, contrôle à la vente 110 € TTC
 - Notre-Dame-de-Riez : SPANC Pays de Saint-Gilles-Croix-de-Vie, tél. 02 51 55 94 00, contrôle à la vente 154,55 € HT / 170 € TTC
-- Palluau : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Palluau : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Péault : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Petosse : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Pissotte : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
@@ -3976,10 +4145,10 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Puy-de-Serre : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Puyravault : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Réaumur : SPANC Pays de Pouzauges, tél. 02 51 57 14 23, contrôle à la vente 150 € TTC
-- Rives de l’Yon : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Rives de l’Yon : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Rives-d’Autise : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Rives-du-Fougerais : SPANC Pays de la Châtaigneraie, tél. 02 51 69 61 43, contrôle à la vente voir la fiche
-- Rocheservière : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- Rocheservière : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - Rochetrejoux : SPANC Pays de Chantonnay, tél. 02 51 94 40 23, contrôle à la vente voir la fiche
 - Rosnay : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Saint-André-Goule-d’Oie : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
@@ -3991,9 +4160,9 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Saint-Cyr-des-Gâts : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Saint-Cyr-en-Talmondais : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Saint-Denis-du-Payré : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- Saint-Denis-la-Chevasse : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Saint-Denis-la-Chevasse : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Saint-Étienne-de-Brillouet : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- Saint-Étienne-du-Bois : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
+- Saint-Étienne-du-Bois : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
 - Saint-Fulgent : SPANC Pays de Saint-Fulgent-Les Essarts, tél. 02 52 61 45 54, contrôle à la vente 200,00 €
 - Saint-Georges-de-Pointindoux : SPANC Pays des Achards, tél. 02 51 05 94 49, contrôle à la vente 165 €
 - Saint-Germain-de-Prinçay : SPANC Pays de Chantonnay, tél. 02 51 94 40 23, contrôle à la vente voir la fiche
@@ -4025,8 +4194,8 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Saint-Michel-en-l’Herm : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Saint-Michel-le-Cloucq : SPANC Pays de Fontenay-Vendée, tél. 02 28 13 04 50, contrôle à la vente 150 €
 - Saint-Paul-en-Pareds : SPANC Pays des Herbiers, tél. 02 51 66 82 27, contrôle à la vente voir la fiche
-- Saint-Paul-Mont-Penit : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 135 € ; 250 € au-delà de 20 EH
-- Saint-Philbert-de-Bouaine : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- Saint-Paul-Mont-Penit : SPANC Vie et Boulogne, tél. 02 51 31 13 01, contrôle à la vente 160 €
+- Saint-Philbert-de-Bouaine : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - Saint-Pierre-du-Chemin : SPANC Pays de la Châtaigneraie, tél. 02 51 69 61 43, contrôle à la vente voir la fiche
 - Saint-Pierre-le-Vieux : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Saint-Prouant : SPANC Pays de Chantonnay, tél. 02 51 94 40 23, contrôle à la vente voir la fiche
@@ -4053,13 +4222,13 @@ Les 253 communes de Vendée et leur SPANC : téléphone, prix du contrôle à la
 - Talmont-Saint-Hilaire : SPANC Vendée Grand Littoral, tél. —, contrôle à la vente 183,60 €
 - Terval : SPANC Pays de la Châtaigneraie, tél. 02 51 69 61 43, contrôle à la vente voir la fiche
 - Thiré : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
-- Thorigny : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Thorigny : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Tiffauges : SPANC Pays de Mortagne, tél. 02 51 63 06 06, contrôle à la vente 130 € TTC
-- Treize-Septiers : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 169 € TTC
+- Treize-Septiers : SPANC Terres de Montaigu, tél. 02 51 46 45 45, contrôle à la vente 176 € TTC
 - Treize-Vents : SPANC Pays de Mortagne, tél. 02 51 63 06 06, contrôle à la vente 130 € TTC
 - Triaize : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
 - Vairé : SPANC Sables d’Olonne Agglomération, tél. 02 51 23 16 00, contrôle à la vente 140 €
-- Venansault : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente voir la fiche
+- Venansault : SPANC La Roche-sur-Yon Agglomération, tél. 02 51 05 55 48, contrôle à la vente 129 €
 - Vendrennes : SPANC Pays des Herbiers, tél. 02 51 66 82 27, contrôle à la vente voir la fiche
 - Vix : SPANC Vendée Sèvre Autise, tél. 02 51 50 48 80, contrôle à la vente 200 €
 - Vouillé-les-Marais : SPANC Sud Vendée Littoral, tél. 02 51 30 51 15, contrôle à la vente 160 €
