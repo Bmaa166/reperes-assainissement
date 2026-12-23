@@ -410,38 +410,51 @@ R : Non, l’assainissement n’en fait pas partie. L’Anah peut intervenir pou
 Q : Les aides sont-elles possibles après un achat ?
 R : Cela dépend de l’intercommunalité : certaines aides sont réservées aux logements acquis avant 2011, d’autres excluent la mise aux normes après une vente. Vérifiez les conditions avant de signer le devis.
 
-## Entretien et vidange d’une installation d’assainissement
+## Vidange de fosse septique : quel prix en Loire-Atlantique et en Vendée ?
 URL : https://reperes-assainissement.fr/entretien-vidange
-
-Une installation bien entretenue dure plus longtemps et passe sans souci les contrôles du SPANC. L’essentiel tient en trois règles : vidanger au bon moment, passer par un vidangeur agréé, garder le justificatif.
-Quand vidanger ?
-La fosse doit être vidangée dès que la hauteur de boues dépasse 50 % du volume utile (arrêté du 7 septembre 2009, article 15). La vieille règle « au moins tous les 4 ans » vient d’un arrêté de 1996, abrogé : on la trouve encore dans des documents récents, mais elle ne s’applique plus.
-Pour les micro-stations et filtres compacts , c’est l’avis d’agrément du modèle qui fixe le seuil, souvent autour de 30 % du décanteur. La notice du fabricant l’indique.
-Qui peut vidanger ?
-Uniquement une entreprise agréée par le préfet (agrément de 10 ans).
-Elle remet un bordereau en 3 volets : un pour vous, un pour elle, un pour la filière qui élimine les matières. Gardez le vôtre.
-En Loire-Atlantique, la préfecture publie la liste des vidangeurs agréés (mise à jour du 6 novembre 2025).
-Combien ça coûte ?
-Poste Montant indicatif
-Vidange d’une fosse 200 à 350 €
-Contrat d’entretien d’une micro-station 100 à 250 € par an
-Électricité d’une micro-station Selon le modèle (exemple publié : 483 kWh par an pour un modèle 6 EH)
-Renouvellement du média d’un filtre compact 1 500 à 3 000 € tous les 10 à 15 ans
+Une vidange de fosse septique de 3 m³ coûte de 209 à 350 € en Loire-Atlantique et en Vendée, d’après les tarifs publiés que nous avons relevés. Les prix les plus bas sont ceux de deux SPANC du 44, qui ont négocié avec un vidangeur. Tous les SPANC ne proposent pas ce service : appelez le vôtre avant de commander.
+Quel est le prix d’une vidange de fosse septique en 44 et 85 ?
+Il dépend d’abord du volume de la cuve. Ce tableau réunit des tarifs publiés par des services et des professionnels d’ici, pas des moyennes nationales.
+Prix d’une vidange programmée, en euros. Relevé du 23 décembre 2026.
+Qui publie le prix | 2 m³ | 3 m³ | 4 m³ | 5 m³ | 
+SPANC du Pays d’Ancenis (44) | 209 | 209 | 221 | 239 | 
+SPANC d’Erdre et Gesvres (44) | 190 | 210 | 217 | 225 | 
+SPANC de Vie et Boulogne (85) | 260 | 278 | 330 | 380 | 
+Le Petit Vidangeur, entreprise agréée dans le 44 | 220 | 242 | 264 | non affiché | 
+TTC, sauf Vie et Boulogne, dont la grille ne précise pas HT ou TTC. Pays d’Ancenis : tarifs mis à jour le 15 septembre 2026. Erdre et Gesvres : prix valables depuis le 4 août 2025, à faire confirmer. Vie et Boulogne : grille au 1er janvier 2026.
+En Vendée, la CAPEB (syndicat d’artisans du bâtiment) donnait en 2024 un repère de 280 à 350 € par vidange. Entre le tarif le plus bas pour 3 m³ et le haut de ce repère, l’écart est de 141 €. Demandez donc deux prix.
+Est-ce moins cher de passer par le SPANC ?
+Dans nos relevés du 44, oui : 209 et 210 € pour 3 m³, contre 242 € chez le vidangeur qui affiche ses prix. Le SPANC négocie un tarif pour tout son territoire. Vous commandez auprès de lui, et l’entreprise retenue vient chez vous.
+Le service est facultatif : vous pouvez choisir un autre vidangeur agréé.
+Il est réservé aux habitants du territoire.
+Il s’ajoute à la redevance de contrôle : vidanger et contrôler sont deux prestations différentes.
+Votre SPANC n’est pas dans le tableau ? Trouvez son téléphone dans la liste du 44 ou celle du 85, et posez une seule question : « Avez-vous un tarif négocié pour la vidange ? »
+Quels suppléments peuvent s’ajouter ?
+L’urgence, le déplacement pour rien et les ouvrages en plus. Voici ce que facturent les deux SPANC du 44 :
+Supplément | Pays d’Ancenis | Erdre et Gesvres | 
+Vidange en urgence, 3 m³ | 253 € au lieu de 209 € | 240 € au lieu de 210 €, sous 48 h | 
+Camion venu pour rien (absent, ouvrage inaccessible) | 97 € | 175 € | 
+Bac à graisse | 44 € par ouvrage annexe | 168 € s’il est vidé seul | 
+Poste de relevage | 44 € par ouvrage annexe | 155 € | 
+Le plus évitable est le déplacement pour rien. La veille, dégagez les regards, puis mesurez la distance entre la cuve et l’endroit où le camion peut se garer. Donnez cette distance au téléphone.
+Tous les combien faut-il vidanger ?
+Quand la hauteur de boues dépasse 50 % du volume utile de la fosse (arrêté du 7 septembre 2009, article 15). La règle « au moins tous les 4 ans » vient d’un arrêté de 1996, abrogé : on la lit encore partout, mais elle ne s’applique plus. Si on vous l’oppose, demandez d’abord une mesure des boues.
+Pour les micro-stations et filtres compacts, l’avis d’agrément du modèle fixe le seuil, souvent autour de 30 % du décanteur. La notice du fabricant l’indique.
+Espacer les vidanges compte plus que gagner 20 € sur une facture. À 242 €, une vidange tous les 5 ans revient à 48 € par an ; tous les 3 ans, à 81 €.
+Que faire le jour de la vidange ?
+Préparez surtout la remise en eau : elle est souvent à votre charge. Le SPANC d’Erdre et Gesvres donne ces consignes :
+Remplissez la cuve tout de suite, au tuyau d’arrosage, au moins aux deux tiers. Une fosse vide peut se déformer ou remonter sous la pression de l’eau du sol. Seules les fosses étanches ne se remplissent pas.
+Ne faites pas décaper la fosse. Un peu de boue laissée au fond relance les bactéries.
+Évitez l’hiver si la cuve est en plastique et non ancrée, quand la nappe est haute. Dans le doute, attendez une période sèche.
+Qui a le droit de vidanger une fosse septique ?
+Uniquement une entreprise agréée par le préfet. Vérifiez son numéro d’agrément dans nos listes : vidangeurs agréés du 44 et vidangeurs agréés du 85.
+Elle vous remet un bordereau en 3 volets : un pour vous, un pour elle, un pour la filière qui traite les boues. Gardez le vôtre : le SPANC peut le demander au prochain contrôle.
 Entretien selon la filière
-Fosse + épandage ou filtre à sable : surveiller le niveau des boues, vidanger au seuil, laisser le terrain d’épandage accessible et dégagé.
-Filtre compact : vidange de la fosse et renouvellement du média filtrant selon la notice.
-Micro-station : contrat d’entretien conseillé, vidanges plus fréquentes, surveillance du compresseur.
-Filtre planté : alterner les bassins chaque semaine, couper les roseaux une fois par an, retirer les dépôts environ tous les 10 ans.
-Odeurs, refoulement ou eau qui ressort dans le jardin : voir que faire en cas d’odeurs ou de débordement . Le SPANC vérifie l’entretien lors du contrôle périodique : voir le contrôle du SPANC .
-
-Q : Faut-il vidanger tous les 4 ans ?
-R : Non, cette règle vient d’un arrêté de 1996 aujourd’hui abrogé. La règle actuelle : vidanger dès que les boues dépassent 50 % du volume utile de la fosse. Pour les dispositifs agréés, c’est l’avis d’agrément qui fixe le seuil.
-
-Q : Combien coûte une vidange ?
-R : Environ 200 à 350 € selon les sources et la contenance, avec une TVA à 10 % dans un logement de plus de 2 ans.
-
-Q : Que faire du bordereau de vidange ?
-R : Le conserver : il prouve que l’entretien a été fait par un vidangeur agréé et peut être demandé lors du contrôle du SPANC.
+Fosse + épandage ou filtre à sable : surveiller le niveau des boues, vidanger au seuil, laisser le terrain d’épandage accessible et dégagé.
+Filtre compact : vidange de la fosse et renouvellement du média filtrant selon la notice.
+Micro-station : contrat d’entretien conseillé, vidanges plus fréquentes, surveillance du compresseur. Le détail : l’entretien d’une micro-station.
+Filtre planté : alterner les bassins chaque semaine, couper les roseaux une fois par an, retirer les dépôts environ tous les 10 ans.
+Pour votre budget, comptez 100 à 250 € par an pour le contrat d’entretien d’une micro-station, et 1 500 à 3 000 € tous les 10 à 15 ans pour le média d’un filtre compact. Odeurs ou eau qui ressort dans le jardin : voir que faire en cas d’odeurs ou de débordement.
 
 ## Odeurs, refoulement, débordement de fosse : que faire ?
 URL : https://reperes-assainissement.fr/odeurs-debordement-fosse
