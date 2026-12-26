@@ -40,7 +40,7 @@
         'Première étape : une étude de sol et de filière (350 à 800 €), puis le dossier de conception à faire valider par le SPANC avant tout chantier.',
         'Budget courant d’une installation complète pour une maison familiale : 8 000 à 12 000 €, avant frais annexes.'
       ],
-      liens: [['/etapes-travaux', 'Les étapes des travaux'], ['/filieres', 'Choisir sa filière'], ['/aides', 'Simuler mes aides']]
+      liens: [['/prix', 'Les prix et les étapes des travaux'], ['/filieres', 'Choisir sa filière'], ['/aides', 'Simuler mes aides']]
     },
     danger: {
       pill: ['Non conforme probable', 'warn'],

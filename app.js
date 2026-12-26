@@ -425,7 +425,7 @@ go(0);
     };
     var LOC = {
       'nantes-metropole': { t: '15 % des travaux (30 % pour les ménages modestes), 50 % (65 %) si la non-conformité est jugée prioritaire ; travaux plafonnés à 8 000 € HT selon la métropole (10 500 € HT selon l’ANIL) ; dispositif 2025-2030.',
-        c: function (p) { if (p.z === 'vol') return NO(NC); var b = Math.min(ht(p.m), 8000); return { k: 'rng', lo: 0.15 * b, hi: 0.65 * b, why: 'le taux dépend de vos revenus et de la priorité de la non-conformité : à confirmer auprès du service' }; } },
+        c: function (p) { if (p.z === 'vol') return NO(NC); var b = Math.min(ht(p.m), 8000); var m = p.cat === 'mo' || p.cat === 'tmo'; return { k: 'rng', lo: (m ? 0.3 : 0.15) * b, hi: (p.cat && !m ? 0.5 : 0.65) * b, why: (p.cat ? 'de ' + (m ? '30 à 65' : '15 à 50') + ' % selon la priorité de la non-conformité' : 'le taux dépend de vos revenus et de la priorité de la non-conformité') + ' : à confirmer auprès du service' }; } },
       'grand-lieu': { t: 'Depuis le 01/07/2025 : 35 % (très modestes), 25 % (modestes) ou 15 % (modestes + 10 %) de travaux plafonnés à 10 000 € TTC, pour des travaux d’au moins 3 000 € TTC validés par le SPANC.',
         c: function (p) {
           if (p.z === 'vol') return NO(NC); if (p.m < 3000) return NO('travaux d’au moins 3 000 € TTC exigés');
@@ -534,12 +534,12 @@ go(0);
     var li = function (h, a, b) { return '<li><b>' + h + '</b> — ' + a + (b ? ' <span class="src">' + b + '</span>' : '') + '</li>'; };
     var amt = function (r) {
       if (r.k === 'val') return fmt(r.v); if (r.k === 'max') return 'jusqu’à ' + fmt(r.v);
-      if (r.k === 'rng') return rng(Math.round(r.lo / 10) * 10, Math.round(r.hi / 10) * 10); return 'montant à confirmer';
+      if (r.k === 'rng') return rng(Math.round(Math.min(r.lo, r.hi) / 10) * 10, Math.round(r.hi / 10) * 10); return 'montant à confirmer';
     };
     var run = function () {
       var slug = se.value;
       if (!slug) { out.hidden = false; out.innerHTML = '<p class="sim-warn">Choisissez votre commune ou votre intercommunalité pour voir les aides de votre territoire.</p>'; return; }
-      var n = Math.max(1, Math.min(12, parseInt($('#sa-n', sa).value, 10) || 1)), rv = $('#sa-r', sa).value.replace(/[^0-9]/g, '');
+      var n = Math.max(1, Math.min(12, parseInt($('#sa-n', sa).value, 10) || 1)), rv = $('#sa-r', sa).value.replace(/[.,]\d{1,2}\s*€?\s*$/, '').replace(/[^0-9]/g, '');
       var p = { n: n, r: rv === '' ? null : parseInt(rv, 10), st: $('#sa-s', sa).value, z: $('#sa-z', sa).value, a: $('#sa-a', sa).value, f: $('#sa-f', sa).value, m: Math.max(0, parseFloat($('#sa-m', sa).value) || 0) };
       p.cat = catOf(n, p.r); p.mo11 = p.r !== null && p.r <= plafA('mo', n) * 1.1;
       var name = se.options[se.selectedIndex].text, L = LOC[slug], r = L ? L.c(p) : null, ok = [], ko = [];
