@@ -638,7 +638,7 @@ go(0);
   function bandeau() {
     if (document.getElementById('cookies')) return;
     var b = document.createElement('div'); b.id = 'cookies'; b.className = 'cookies'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Mesure d’audience');
-    b.innerHTML = '<p>Puis-je mesurer votre visite avec Google Analytics\u00a0? Cela dépose des cookies et m’aide à savoir quelles pages sont utiles. <a href="/confidentialite#mesure-audience">En savoir plus</a></p><div class="cookies-btn"><button type="button" class="btn ghost sm" data-c="non">Refuser</button><button type="button" class="btn ghost sm" data-c="oui">Accepter</button></div>';
+    b.innerHTML = '<p>Mesure d’audience Google (cookies)\u00a0? <a href="/confidentialite#mesure-audience">Détails</a></p><div class="cookies-btn"><button type="button" class="btn ghost sm" data-c="non">Refuser</button><button type="button" class="btn ghost sm" data-c="oui">Accepter</button></div>';
     b.addEventListener('click', function (e) {
       var v = e.target.getAttribute && e.target.getAttribute('data-c'); if (!v) return;
       ecrire(v); b.remove(); if (v === 'oui') charger(); else effacer();
