@@ -5,7 +5,7 @@
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   if (get('ux-theme') === 'dark') root.setAttribute('data-theme', 'dark');
-  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/ux.css?' + V; document.head.appendChild(css);
+  var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/ux.css?t3012' + V; document.head.appendChild(css);
   /* Revenir : reprise de lecture, partage (module à part, rien n'est envoyé) */
   var rv = document.createElement('script'); rv.src = '/revenir.js?' + V; rv.defer = true; rv.dataset.pin = '1'; document.head.appendChild(rv);
 

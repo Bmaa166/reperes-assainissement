@@ -77,3 +77,6 @@ form button[disabled]::after{content:"";margin-left:8px;width:13px;height:13px;v
 [data-theme=dark] .table-wrap tr{background:var(--card)}
 [data-theme=dark] /* Bandeau de consentement */
 .cookies{background:var(--card)}
+
+/* Téléphone (30/12/2026) : boutons assez grands pour le doigt, champs qui ne font pas zoomer l'écran */
+@media(pointer:coarse){.ux-tool{position:relative}.ux-tool::before{content:"";position:absolute;inset:-5px -3px}.ux-b,.rv-b,.ux-cookie .ux-b{min-height:44px}.ux-page .ux-b{padding:10px 16px}summary{min-height:44px;box-sizing:border-box;padding-top:9px;padding-bottom:9px}footer button{min-height:44px}input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:max(16px,1em)}}
