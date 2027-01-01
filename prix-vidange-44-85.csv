@@ -1,0 +1,5 @@
+service;departement;prix_2m3_eur;prix_3m3_eur;prix_4m3_eur;prix_5m3_eur;taxe;date_du_tarif;source;releve_le
+SPANC Pays d'Ancenis;44;209;209;221;239;TTC;2026-09-15;https://www.pays-ancenis.com/entretien-et-vidange-dassainissement-individuel;2026-12-23
+SPANC Erdre et Gesvres;44;190;210;217;225;TTC;2025-08-04;https://www.cceg.fr/fileadmin/documents/CCEG/Assainissement/FLYER_VIDANGE_ORTEC_Environnement_ALZEO.pdf;2026-12-23
+SPANC Vie et Boulogne;85;260;278;330;380;non précisé;2026-01-01;https://www.vie-et-boulogne.fr/wp-content/uploads/2025/12/SPANC_TARIFS_2026.pdf;2026-12-23
+Le Petit Vidangeur (entreprise);44;220;242;264;;TTC;2026-10-08;https://www.le-petit-vidangeur.fr/tarifs/;2026-12-23
